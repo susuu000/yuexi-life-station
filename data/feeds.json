@@ -1,139 +1,146 @@
 {
-  "updatedAt": "2026-11-28T12:55:31.918Z",
+  "updatedAt": "2026-11-28T18:53:02.320Z",
   "news": {
     "data": [
       {
-        "title": "以赛促学 2026年哈尔滨市学生科技作品展示大赛开赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739400.shtml",
+        "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
         "date": "2026-11-28",
         "source": "中新网·要闻",
-        "summary": "中新网哈尔滨11月28日电 (记者 韩雪)11月28日，2026年哈尔滨市学生科技作品展示大赛暨科学教育“做中学”实践活动市级现场比赛在哈尔滨市松南学校举行。本次比赛以“科技创新点亮未来”为主题，集中展示全市中小学科学教育“做中学”领航行动的阶段性成果。"
+        "summary": "中新网北京11月29日电(记者 李京统)中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。"
       },
       {
-        "title": "第七届“用英语讲中国故事大会”在北京启动 架起文明互鉴之桥",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739399.shtml",
+        "title": "美方被曝正施压以色列落实加沙停火协议",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
         "date": "2026-11-28",
         "source": "中新网·要闻",
-        "summary": "中新网北京11月28日电 (记者 陈杭)第七届“用英语讲中国故事大会”27日在清华大学启幕。本届大会设置大学组、来华留学生组、海外组三大组别，广邀全球青年学子，以语言为纽带、以故事为载体，鼓励青年讲述他们心中的中国故事，以青春力量推动中外青少年民心相通、深化世界文明交流互鉴。"
+        "summary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。"
       },
       {
-        "title": "流感疫苗接种前后有哪些注意事项",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-28/10739408.shtml",
+        "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
         "date": "2026-11-28",
         "source": "中新网·要闻",
-        "summary": "视频：流感疫苗接种前后有哪些注意事项来源：新华网"
+        "summary": "当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。"
       },
       {
-        "title": "田间直播AI带货 北京市政协助力“村播”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739396.shtml",
+        "title": "中国队晋级2027年世界棒球12强赛正赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
         "date": "2026-11-28",
         "source": "中新网·要闻",
-        "summary": "中新网北京11月28日电 (记者 程小路)“欢迎各位来大美房山，从登山步道上山看日出，尝尝香甜的柿子，喝一杯柿子咖啡……”北京康蔬源种植专业合作社的一处蔬菜大棚里，田间溯源直播为农产品和乡村美景“带货”。几公里外，石楼镇新农人电商直播基地同时进行数场不同品类的直播，展示房山非遗美食“苏造酱”及各种特色产品。"
+        "summary": "中新社中山11月28日电 (记者 张璐)2027年世界棒球12强赛资格赛(中山赛区)(简称“中山资格赛”)28日在广东中山国际棒垒球中心收官。中国队以1:4不敌尼加拉瓜队，以中山资格赛第二名的成绩晋级2027年世界棒球12强赛正赛。"
       },
       {
-        "title": "慈善板网球友谊赛在港举行 善款用于资助特殊学童与基层家庭",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739397.shtml",
+        "title": "水利部：强化防范应对极端性水旱灾害",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
         "date": "2026-11-28",
         "source": "中新网·要闻",
-        "summary": "中新网香港11月28日电 由香港马湾公园“挪亚方舟”与非营利机构“Rainbow Foundation”合办的“2026慈善板网球友谊赛×亲子同乐日”28日在香港举行。"
+        "summary": "记者从水利部了解到，受超强厄尔尼诺影响，当前和今后一个时期，水旱灾害防御面临的气候条件将极为不利。目前，黄河上游内蒙古河段已出现首凌，预计12月上中旬出现首封，都较常年同期偏晚。气温波动变化更容易形成冰塞、冰坝，增加黄河凌汛风险。初步研判，长江流域、太湖流域、松花江流域也存在发生流域性洪水的风险，其他流域也会发生不同程…"
       },
       {
-        "title": "重庆：300多年古银杏树渐染金黄 景致宜人",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739372.shtml",
+        "title": "香港举行2026年度勋衔颁授典礼 3人获颁大紫荆勋章",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739451.shtml",
         "date": "2026-11-28",
         "source": "中新网·要闻",
-        "summary": "11月28日，在重庆两江新区陈家大院（又名“举人楼”）外，一株树龄300多年的古银杏树逐渐染黄，金色枝叶与古建筑相映成趣，呈现出初冬时节的独特景致，吸引市民前来赏景游玩。中新社记者 何蓬磊 摄 11月28日，在重庆两江新区陈家大院（又名“举人楼”）外，一株树龄300多年的古银杏树逐渐染黄，金色枝叶与古建筑相映成趣，呈现…"
+        "summary": "中新社香港11月28日电 香港特区2026年度勋衔颁授典礼28日起一连两日在香港礼宾府宴会厅举行。香港特区行政长官李家超在首日为出席典礼的302名受勋人士颁授勋衔及奖状。"
       },
       {
-        "title": "“火力全开”保供应 “电”亮万家灯火",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739383.shtml",
+        "title": "从“临居”到“邻居”：“旅居云南”有了新内涵",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739450.shtml",
         "date": "2026-11-28",
         "source": "中新网·国内",
-        "summary": "入冬以来，多股冷空气影响我国。中央气象台27日发布天气预报，预计冷空气将继续影响中东部地区，新疆北部、内蒙古东部、黑龙江、吉林北部等地部分地区有小到中雪或雨夹雪，局地大到暴雪。"
+        "summary": "中新网昆明11月28日电 (记者 缪超 陈静)初冬的云南，暖阳洒满群山。正在昆明召开的云南省第十二次党代会，解锁了云岭大地团结和睦幸福新图景。"
       },
       {
-        "title": "第十六届中国航展首架俄罗斯展团包机顺利抵达珠海",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739356.shtml",
+        "title": "如何“树”立美丽云南新形象",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739449.shtml",
         "date": "2026-11-28",
         "source": "中新网·国内",
-        "summary": "中新网珠海11月28日电 (记者 邓媛雯)第十六届中国航展首架俄罗斯展团包机GELIX航空伊尔-76运输机在乌鲁木齐经停后，28日下午顺利抵达珠海金湾机场。这是本届航展首票俄罗斯展团进境展览品经空运入境珠海。"
+        "summary": "中新网昆明11月28日电 (记者 陈静 缪超)“在善洲林场的日日夜夜，风吹树响，满目青翠，那就是‘绿色低碳的美丽云南’的具体模样。”云南省党代表、杨善洲干部学院副主任周波说。他18岁就跟着杨善洲上大亮山种树，一种就是20年。"
       },
       {
-        "title": "中巴航天合作三十六载铺就共赴星河之路",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739348.shtml",
+        "title": "内蒙古边关民警用坚守筑牢祖国北疆钢铁长城",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739444.shtml",
         "date": "2026-11-28",
         "source": "中新网·国内",
-        "summary": "北京时间2026年11月25日，巴基斯坦航天员穆罕默德·齐尚·阿里与中国航天员汤洪波、武毅共乘神舟二十四号，顺利入驻中国空间站。中巴建交75周年之际，“天宫”空间站迎来首位外籍航天员，两国在航天合作领域迈出历史性一步。"
+        "summary": "中新网兴安盟11月28日电 题：内蒙古边关民警用坚守筑牢祖国北疆钢铁长城"
       },
       {
-        "title": "3名航天员将携“神秘礼物”返回地球",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739307.shtml",
+        "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739436.shtml",
         "date": "2026-11-28",
         "source": "中新网·国内",
-        "summary": "据中国载人航天工程办公室消息，北京时间2026年11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。"
+        "summary": "中新网天津11月28日电 (记者 周昕)第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。"
       },
       {
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739295.shtml",
-        "date": "2026-11-28",
-        "source": "中新网·国内",
-        "summary": "中新网北京11月28日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行…"
-      },
-      {
-        "title": "专家学者湖北枝江共探乡村阅读提质新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739393.shtml",
+        "title": "黑龙江齐齐哈尔：老工业基地转型 “数字鹤城”启新程",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739435.shtml",
         "date": "2026-11-28",
         "source": "中新网·社会",
-        "summary": "中新网宜昌11月28日电 (董晓斌 胡波 黄路遥)2026年度“书香中国万里行·枝江站”主题活动28日举行，来自全国的专家学者、作家及基层阅读推广人等相聚湖北枝江岛上书店，共探乡村阅读提质新路径。"
+        "summary": "中新网齐齐哈尔11月28日电 (记者 田德雨)11月27日，由黑龙江省委宣传部、省数据局组织的“给力！新引擎”数字经济篇主题采访活动走进齐齐哈尔市。作为老工业基地和绿色食品基地，齐齐哈尔锚定“数字鹤城”建设，坚持场景牵引、应用优先，统筹数字产业化、产业数字化，以数字经济激活振兴新引擎。"
       },
       {
-        "title": "一天走过八千年：海外留学生在河南漯河开启“文化闯关”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739390.shtml",
+        "title": "广西北海全域文旅消费地图上线 百万消费券同步投放",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739430.shtml",
         "date": "2026-11-28",
         "source": "中新网·社会",
-        "summary": "中新网漯河11月28日电 (经晓佳)11月27日，两位巴基斯坦籍留学生艾杰和王丽跟随“何以中国·探寻中华文明地标”网络主题宣传活动采访团走进河南漯河，先后探访许慎文化园、小商桥和贾湖遗址博物馆，在沉浸式体验中开启了一场别致的“文化闯关”。"
+        "summary": "中新网北海11月28日电(翟李强)11月28日，依托广西壮族自治区第十六届运动会当前赛事热度持续升温契机，北海全域文旅消费地图正式上线，北海文旅消费季同步启动。活动投放百万级文旅消费券，覆盖景区门票、酒店住宿、出行打车等高频消费场景，以惠民举措激活文旅消费活力。"
       },
       {
-        "title": "咖啡香里藏善意 重庆一社区招募“微光合伙人”探索公益新模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739386.shtml",
+        "title": "（走进中国乡村）湖南千年宁乡栀子“链”出富民产业",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739412.shtml",
         "date": "2026-11-28",
         "source": "中新网·社会",
-        "summary": "中新网重庆11月28日电 (记者 钟旖)28日，位于重庆市南岸区海棠溪街道四公里社区的“微光院子”里飘出阵阵咖啡香——该社区首个“微光合伙人”项目“微光咖啡”正式开门迎客。"
+        "summary": "中新社长沙11月28日电 题：湖南千年宁乡栀子“链”出富民产业"
       },
       {
-        "title": "阿富汗一中学附近爆炸致10死110伤 疑涉及人为疏忽",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739368.shtml",
+        "title": "创意视频 | 一地三区，河北亮底牌啦",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739413.shtml",
         "date": "2026-11-28",
-        "source": "中新网·国际",
-        "summary": "中新网11月28日电 据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。"
+        "source": "中新网·社会",
+        "summary": "视频：创意视频 | 一地三区，河北亮底牌啦来源：冀云"
       },
       {
-        "title": "第四届中泰治国理政经验互学互鉴高端对话会在曼谷举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739234.shtml",
+        "title": "何以“文商旅”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739411.shtml",
         "date": "2026-11-28",
-        "source": "中新网·国际",
-        "summary": "中新网曼谷11月28日电(梁峻祥 王茜 李映民)第四届中泰治国理政经验互学互鉴高端对话会27日在曼谷举行。中国外文局副局长于运全，泰国交通部副部长桑佩·汶亚玛尼，泰国国会下议院法院事务、独立机构、检察机关、国有企业、公共机构及基金委员会委员兼顾问阿卡拉德·翁皮塔洛，中国驻泰国大使馆参赞侯佩，亚太智库主任威伦·披差翁帕迪…"
+        "source": "中新网·社会",
+        "summary": "一趟旅行，有多少种打开方式？"
       },
       {
-        "title": "日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739304.shtml",
+        "title": "2026南迦巴瓦文化艺术交流月“幸福舞台·活力林芝”村 T·乡村服饰风情秀专场举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739405.shtml",
         "date": "2026-11-28",
-        "source": "中新网·国际",
-        "summary": "中新网11月28日电 综合报道，日本政府谋求调整核政策等扩军动向持续引发担忧。日媒指出，“无核三原则”绝非一句口号，日本政府应当坚持这一基本国策。另一方面，日本多方批评高市政府推进“再军事化”，警告政府绝不能再次走上错误的道路。"
+        "source": "中新网·社会",
+        "summary": "中新网拉萨11月28日电 (李林)27日，“幸福舞台·活力林芝”百姓大舞台城市文化活动之“村 T·乡村服饰风情秀”专场在西藏林芝市工布公园民族团结广场举行。"
       },
       {
-        "title": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739301.shtml",
+        "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
         "date": "2026-11-28",
         "source": "中新网·国际",
-        "summary": "据日本方面27日消息，日本长崎市当天召开长崎核爆资料馆运营审议会会议，公布更新版展陈资料，将有关南京大屠杀的展陈解说文案改为“南京事件”。"
+        "summary": "据日本方面消息，日本长崎市27日召开长崎原子弹爆炸资料馆运营审议会，公布了展陈解说文本方案，其中，竟然将有关南京大屠杀的解说文案改为所谓“杀害大量平民和俘虏的南京事件”。"
       },
       {
-        "title": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739211.shtml",
+        "title": "俄罗斯堪察加半岛发生6.8级地震 震源深度200公里",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml",
         "date": "2026-11-28",
         "source": "中新网·国际",
-        "summary": "中新网北京11月28日电 (记者 马帅莎)据中国载人航天工程办公室消息，11月28日，巴基斯坦总理穆罕默德·夏巴兹·谢里夫和巴基斯坦国防军司令兼陆军参谋长赛义德·阿西姆·穆尼尔元帅，在巴基斯坦太空与高层大气研究委员会总部，与在中国空间站执行神舟二十四号载人飞行任务的巴基斯坦航天员穆罕默德·齐尚·阿里进行了天地通话。(完…"
+        "summary": "中国地震台网正式测定：11月28日21时15分，在俄罗斯堪察加半岛(北纬53.75度，东经158.20度)发生6.8级地震，震源深度200公里。"
+      },
+      {
+        "title": "中企承建圭亚那新麦肯锡-维斯马大桥通车",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739425.shtml",
+        "date": "2026-11-28",
+        "source": "中新网·国际",
+        "summary": "中新网圭亚那林登11月28日电 (张浩 周树林)由中国铁建承建的圭亚那林登新麦肯锡-维斯马大桥日前正式建成通车。圭亚那总统穆罕默德·阿里、中国驻圭亚那大使杨扬共同出席通车仪式。"
+      },
+      {
+        "title": "阿富汗东部一学校附近发生爆炸致10死110伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
+        "date": "2026-11-28",
+        "source": "中新网·国际",
+        "summary": "中新社北京11月28日电 喀布尔消息：当地时间28日，阿富汗东部库纳尔省一所中学附近发生爆炸，造成至少10人死亡、110余人受伤。"
       },
       {
         "title": "从“深圳时间”到“天宫”迎客",
@@ -143,15 +150,15 @@
         "summary": ""
       },
       {
-        "title": "人民日报评论：英语科目何去何从",
-        "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E8%AE%BA%EF%BC%9A%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E&sa=fyb_news",
+        "title": "中国电视开机率降至30%",
+        "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E7%8E%87%E9%99%8D%E8%87%B330%25&sa=fyb_news",
         "date": "2026-11-28",
         "source": "百度热搜",
         "summary": ""
       },
       {
-        "title": "50万亿元存款集中到期没“搬家”",
-        "url": "https://m.baidu.com/s?word=50%E4%B8%87%E4%BA%BF%E5%85%83%E5%AD%98%E6%AC%BE%E9%9B%86%E4%B8%AD%E5%88%B0%E6%9C%9F%E6%B2%A1%E2%80%9C%E6%90%AC%E5%AE%B6%E2%80%9D&sa=fyb_news",
+        "title": "日本拟调整“老人”定义",
+        "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%8B%9F%E8%B0%83%E6%95%B4%E2%80%9C%E8%80%81%E4%BA%BA%E2%80%9D%E5%AE%9A%E4%B9%89&sa=fyb_news",
         "date": "2026-11-28",
         "source": "百度热搜",
         "summary": ""
@@ -164,25 +171,60 @@
         "summary": ""
       },
       {
-        "title": "小米回应电视开机仍有广告",
-        "url": "https://m.baidu.com/s?word=%E5%B0%8F%E7%B1%B3%E5%9B%9E%E5%BA%94%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E4%BB%8D%E6%9C%89%E5%B9%BF%E5%91%8A&sa=fyb_news",
+        "title": "实验猴价格飙涨至26万一只",
+        "url": "https://m.baidu.com/s?word=%E5%AE%9E%E9%AA%8C%E7%8C%B4%E4%BB%B7%E6%A0%BC%E9%A3%99%E6%B6%A8%E8%87%B326%E4%B8%87%E4%B8%80%E5%8F%AA&sa=fyb_news",
         "date": "2026-11-28",
         "source": "百度热搜",
         "summary": ""
       },
       {
-        "title": "“什么都没有考虑 就是想把他救活”",
-        "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E6%9C%89%E8%80%83%E8%99%91+%E5%B0%B1%E6%98%AF%E6%83%B3%E6%8A%8A%E4%BB%96%E6%95%91%E6%B4%BB%E2%80%9D&sa=fyb_news",
+        "title": "跟于东来在酒吧合影女生：他很接地气",
+        "url": "https://m.baidu.com/s?word=%E8%B7%9F%E4%BA%8E%E4%B8%9C%E6%9D%A5%E5%9C%A8%E9%85%92%E5%90%A7%E5%90%88%E5%BD%B1%E5%A5%B3%E7%94%9F%EF%BC%9A%E4%BB%96%E5%BE%88%E6%8E%A5%E5%9C%B0%E6%B0%94&sa=fyb_news",
         "date": "2026-11-28",
         "source": "百度热搜",
         "summary": ""
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "ai": {
     "data": [
+      {
+        "title": "200亿美元…史上最贵AI自媒体",
+        "url": "https://www.qbitai.com/2026/11/513577.html",
+        "date": "2026-11-28",
+        "source": "量子位",
+        "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。"
+      },
+      {
+        "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+        "url": "https://www.qbitai.com/2026/11/513555.html",
+        "date": "2026-11-28",
+        "source": "量子位",
+        "summary": "这两天转投Gemini的有福了！"
+      },
+      {
+        "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "url": "https://www.qbitai.com/2026/11/513535.html",
+        "date": "2026-11-28",
+        "source": "量子位",
+        "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
+      },
+      {
+        "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+        "url": "https://www.qbitai.com/2026/11/513507.html",
+        "date": "2026-11-28",
+        "source": "量子位",
+        "summary": "这还只是热身"
+      },
+      {
+        "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+        "url": "https://www.qbitai.com/2026/11/513463.html",
+        "date": "2026-11-28",
+        "source": "量子位",
+        "summary": "为了证明黎曼猜想，他已经准备了十几年"
+      },
       {
         "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
         "url": "https://www.qbitai.com/2026/11/513428.html",
@@ -198,25 +240,11 @@
         "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。"
       },
       {
-        "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-        "url": "https://www.qbitai.com/2026/11/513227.html",
-        "date": "2026-11-27",
+        "title": "最新：黎曼猜想证明通过独立验证！",
+        "url": "https://www.qbitai.com/2026/11/513484.html",
+        "date": "2026-11-28",
         "source": "量子位",
-        "summary": "地图能随时修，记忆能跨任务用"
-      },
-      {
-        "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-        "url": "https://www.qbitai.com/2026/11/513194.html",
-        "date": "2026-11-27",
-        "source": "量子位",
-        "summary": "企业需要有用的 AI"
-      },
-      {
-        "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-        "url": "https://www.qbitai.com/2026/11/513163.html",
-        "date": "2026-11-27",
-        "source": "量子位",
-        "summary": "Quickwit查询总耗时降31%，最高降87%"
+        "summary": "六种检查全通过"
       },
       {
         "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
@@ -231,30 +259,9 @@
         "date": "2026-11-27",
         "source": "量子位",
         "summary": "淡泊名利，实至名归🎉"
-      },
-      {
-        "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-        "url": "https://www.qbitai.com/2026/11/513305.html",
-        "date": "2026-11-27",
-        "source": "量子位",
-        "summary": "网页App双端亮出聊天账单"
-      },
-      {
-        "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-        "url": "https://www.qbitai.com/2026/11/513211.html",
-        "date": "2026-11-27",
-        "source": "量子位",
-        "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0"
-      },
-      {
-        "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-        "url": "https://www.qbitai.com/2026/11/513155.html",
-        "date": "2026-11-27",
-        "source": "量子位",
-        "summary": "3D生成的竞争重点正在从“能看”转向“能用”"
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "stock": {
@@ -308,7 +315,7 @@
         "up": true
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "podcastHot": {
@@ -424,20 +431,20 @@
         "summary": "小烘、王王 · 犯罪纪实 · Apple 播客中国区排名第 10"
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "podcastFollow": {
     "data": [
       {
         "id": "pf-1512932915",
-        "title": "No. 312 - 旅行｜切换到「飞行模式」：一场欧洲独行，找回对远方的想象",
+        "title": "No. 313 - 去禅院学太极，跳出都市看不确定性与未来",
         "podcaster": "来都来了_",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/100x100bb.jpg",
         "duration": "",
-        "date": "2026-11-21",
-        "summary": "你心中的“远方”是什么样的，你是如何抵达它的？当琐碎的生活惯性逐渐占据日常，我们如何重新找回对未知的好奇，和奔向远方的动力？都市里长期的压力会消磨我们的想象力，消磨我们对生活、对远方的想象力。但一旦决定开始旅行，心又像被重新擦拭了一样，唤起了久违的活力与期待。这次Nicole分享了她为期15天的欧洲…",
-        "url": "https://www.ximalaya.com/sound/1034459671"
+        "date": "2026-11-28",
+        "summary": "在早就习惯用效率衡量时间、用消费填充闲暇、用结果确认自己的价值的都市里，我们好像有点和自己、和根本的信心脱节了。而丸籽最近惊奇地发现了一个人尽皆知的秘密——我们真的非常需要一个安静、滋养、不被过度打扰的环境，而这件事情并没有想象得那么难。因为她前阵子收获了一个神奇的体验，就是在香海禅院住了3天，完成…",
+        "url": "https://www.ximalaya.com/sound/1036327182"
       },
       {
         "id": "pf-1487143507",
@@ -480,7 +487,7 @@
         "url": "https://www.ximalaya.com/sound/1036018712"
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "sanlian": {
@@ -543,7 +550,7 @@
       }
     ],
     "updatedAt": "2026-11-28T12:55:31.918Z",
-    "stale": false
+    "stale": true
   },
   "subscriptions": {
     "data": {
@@ -854,74 +861,74 @@
             "summary": "目前，北方进入全面供暖季，南方各种取暖设备纷纷启动。供暖开启之后，如出现口干舌燥、皮肤发痒、鼻塞、咳嗽等症状，需格外警惕，很可能你正在遭遇“暖气病”。"
           },
           {
-            "title": "第五届赣南脐橙国际博览会签订脐橙销售合同11.48万吨",
-            "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
+            "title": "福州海丝文旅合作再拓新圈",
+            "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739454.shtml",
             "date": "2026-11-28",
             "source": "中新网·财经",
-            "summary": "中新网江西寻乌11月28日电 (记者 刘力鑫)28日，第五届赣南脐橙国际博览会(以下简称“博览会”)在江西赣州寻乌县开幕，28家果品销售企业现场签订脐橙销售合同11.48万吨，其中国外销售合约3000吨。"
+            "summary": "中新社福州11月28日电 (记者 闫旭)2026年海上丝绸之路国际文化旅游节28日在福州开幕，来自45个国家和地区的国际机构代表、驻华使领馆官员、国际友城代表、旅行商、艺术团体等约520名嘉宾齐聚福州。"
           },
           {
-            "title": "三个维度透视前10个月规上工业利润走势",
-            "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml",
+            "title": "美国媒体人：中国电动汽车何以领跑全球？",
+            "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
             "date": "2026-11-28",
             "source": "中新网·财经",
-            "summary": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1至9月份加快0.5个百分点，今年以来继续保持两位数增长。"
+            "summary": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。"
           }
         ]
       }
     },
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "inspiration": {
     "data": [
       {
-        "title": "巴方官员同巴基斯坦航天员通话",
+        "title": "淡人穿出时髦感的冬季穿搭",
         "source": "抖音热搜",
-        "heat": "1110万",
-        "url": "https://www.douyin.com/search/%E5%B7%B4%E6%96%B9%E5%AE%98%E5%91%98%E5%90%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%80%9A%E8%AF%9D"
+        "heat": "1159万",
+        "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%A9%BF%E5%87%BA%E6%97%B6%E9%AB%A6%E6%84%9F%E7%9A%84%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD"
       },
       {
         "title": "U17国足将迎战塞尔维亚",
         "source": "抖音热搜",
-        "heat": "1109万",
+        "heat": "1088万",
         "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
       },
       {
         "title": "神23和神24航天员完成在轨交接",
         "source": "抖音热搜",
-        "heat": "1108万",
+        "heat": "1077万",
         "url": "https://www.douyin.com/search/%E7%A5%9E23%E5%92%8C%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5"
       },
       {
-        "title": "养老托育两头难有了国家级解法",
+        "title": "俄乌两军冬季战前补给成重中之重",
         "source": "抖音热搜",
-        "heat": "1105万",
-        "url": "https://www.douyin.com/search/%E5%85%BB%E8%80%81%E6%89%98%E8%82%B2%E4%B8%A4%E5%A4%B4%E9%9A%BE%E6%9C%89%E4%BA%86%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%A7%A3%E6%B3%95"
+        "heat": "1053万",
+        "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%B8%A4%E5%86%9B%E5%86%AC%E5%AD%A3%E6%88%98%E5%89%8D%E8%A1%A5%E7%BB%99%E6%88%90%E9%87%8D%E4%B8%AD%E4%B9%8B%E9%87%8D"
       },
       {
-        "title": "淡人穿出时髦感的冬季穿搭",
+        "title": "坐火车的正确打开方式",
         "source": "抖音热搜",
-        "heat": "1045万",
-        "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%A9%BF%E5%87%BA%E6%97%B6%E9%AB%A6%E6%84%9F%E7%9A%84%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD"
+        "heat": "999万",
+        "url": "https://www.douyin.com/search/%E5%9D%90%E7%81%AB%E8%BD%A6%E7%9A%84%E6%AD%A3%E7%A1%AE%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"
       },
       {
-        "title": "76人大胜步行者晋级淘汰赛",
+        "title": "立陶宛高层两天内对台三次发声",
         "source": "抖音热搜",
-        "heat": "1039万",
-        "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%AD%A5%E8%A1%8C%E8%80%85%E6%99%8B%E7%BA%A7%E6%B7%98%E6%B1%B0%E8%B5%9B"
+        "heat": "983万",
+        "url": "https://www.douyin.com/search/%E7%AB%8B%E9%99%B6%E5%AE%9B%E9%AB%98%E5%B1%82%E4%B8%A4%E5%A4%A9%E5%86%85%E5%AF%B9%E5%8F%B0%E4%B8%89%E6%AC%A1%E5%8F%91%E5%A3%B0"
       },
       {
-        "title": "马刺逆转湖人",
+        "title": "拿破仑夹克轻松拿捏秋冬混搭风",
         "source": "抖音热搜",
-        "heat": "928万",
-        "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA%E9%80%86%E8%BD%AC%E6%B9%96%E4%BA%BA"
+        "heat": "871万",
+        "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
       },
       {
-        "title": "独牙200万代勇vs柯秉中",
+        "title": "冬天来一口榴莲炒冰夯爆了",
         "source": "抖音热搜",
-        "heat": "919万",
-        "url": "https://www.douyin.com/search/%E7%8B%AC%E7%89%99200%E4%B8%87%E4%BB%A3%E5%8B%87vs%E6%9F%AF%E7%A7%89%E4%B8%AD"
+        "heat": "861万",
+        "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E6%9D%A5%E4%B8%80%E5%8F%A3%E6%A6%B4%E8%8E%B2%E7%82%92%E5%86%B0%E5%A4%AF%E7%88%86%E4%BA%86"
       },
       {
         "title": "从“深圳时间”到“天宫”迎客",
@@ -930,16 +937,16 @@
         "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E6%B7%B1%E5%9C%B3%E6%97%B6%E9%97%B4%E2%80%9D%E5%88%B0%E2%80%9C%E5%A4%A9%E5%AE%AB%E2%80%9D%E8%BF%8E%E5%AE%A2&sa=fyb_news"
       },
       {
-        "title": "人民日报评论：英语科目何去何从",
+        "title": "中国电视开机率降至30%",
         "source": "百度热搜",
         "heat": "",
-        "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E8%AE%BA%EF%BC%9A%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E&sa=fyb_news"
+        "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E7%8E%87%E9%99%8D%E8%87%B330%25&sa=fyb_news"
       },
       {
-        "title": "50万亿元存款集中到期没“搬家”",
+        "title": "日本拟调整“老人”定义",
         "source": "百度热搜",
         "heat": "",
-        "url": "https://m.baidu.com/s?word=50%E4%B8%87%E4%BA%BF%E5%85%83%E5%AD%98%E6%AC%BE%E9%9B%86%E4%B8%AD%E5%88%B0%E6%9C%9F%E6%B2%A1%E2%80%9C%E6%90%AC%E5%AE%B6%E2%80%9D&sa=fyb_news"
+        "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%8B%9F%E8%B0%83%E6%95%B4%E2%80%9C%E8%80%81%E4%BA%BA%E2%80%9D%E5%AE%9A%E4%B9%89&sa=fyb_news"
       },
       {
         "title": "冰雪季来了 解锁今年新玩法",
@@ -948,55 +955,55 @@
         "url": "https://m.baidu.com/s?word=%E5%86%B0%E9%9B%AA%E5%AD%A3%E6%9D%A5%E4%BA%86+%E8%A7%A3%E9%94%81%E4%BB%8A%E5%B9%B4%E6%96%B0%E7%8E%A9%E6%B3%95&sa=fyb_news"
       },
       {
-        "title": "小米回应电视开机仍有广告",
+        "title": "实验猴价格飙涨至26万一只",
         "source": "百度热搜",
         "heat": "",
-        "url": "https://m.baidu.com/s?word=%E5%B0%8F%E7%B1%B3%E5%9B%9E%E5%BA%94%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E4%BB%8D%E6%9C%89%E5%B9%BF%E5%91%8A&sa=fyb_news"
+        "url": "https://m.baidu.com/s?word=%E5%AE%9E%E9%AA%8C%E7%8C%B4%E4%BB%B7%E6%A0%BC%E9%A3%99%E6%B6%A8%E8%87%B326%E4%B8%87%E4%B8%80%E5%8F%AA&sa=fyb_news"
       },
       {
-        "title": "“什么都没有考虑 就是想把他救活”",
+        "title": "跟于东来在酒吧合影女生：他很接地气",
         "source": "百度热搜",
         "heat": "",
-        "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E6%9C%89%E8%80%83%E8%99%91+%E5%B0%B1%E6%98%AF%E6%83%B3%E6%8A%8A%E4%BB%96%E6%95%91%E6%B4%BB%E2%80%9D&sa=fyb_news"
+        "url": "https://m.baidu.com/s?word=%E8%B7%9F%E4%BA%8E%E4%B8%9C%E6%9D%A5%E5%9C%A8%E9%85%92%E5%90%A7%E5%90%88%E5%BD%B1%E5%A5%B3%E7%94%9F%EF%BC%9A%E4%BB%96%E5%BE%88%E6%8E%A5%E5%9C%B0%E6%B0%94&sa=fyb_news"
       },
       {
-        "title": "巴航天员为何只在中国空间站待几天",
+        "title": "我军45架艘次军机舰船位台岛周边活动",
         "source": "头条热榜",
-        "heat": "823万",
-        "url": "https://www.toutiao.com/trending/7713169712586165810/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713169712586165810%22%2C%22hot_board_impr_id%22%3A%222026112820551855976EA122E39DEFCB90%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%BA%E4%BD%95%E5%8F%AA%E5%9C%A8%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E5%BE%85%E5%87%A0%E5%A4%A9%22%7D&rank=&style_id=40132&topic_id=7713169712586165810"
+        "heat": "878万",
+        "url": "https://www.toutiao.com/trending/7713080906977886746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713080906977886746%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%88%91%E5%86%9B45%E6%9E%B6%E8%89%98%E6%AC%A1%E5%86%9B%E6%9C%BA%E8%88%B0%E8%88%B9%E4%BD%8D%E5%8F%B0%E5%B2%9B%E5%91%A8%E8%BE%B9%E6%B4%BB%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7713080906977886746"
       },
       {
-        "title": "52人摘橘仅留10元警方提级办理",
+        "title": "英语科目何去何从",
         "source": "头条热榜",
-        "heat": "745万",
-        "url": "https://www.toutiao.com/trending/7712644569263079478/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712644569263079478%22%2C%22hot_board_impr_id%22%3A%222026112820551855976EA122E39DEFCB90%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2252%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E8%AD%A6%E6%96%B9%E6%8F%90%E7%BA%A7%E5%8A%9E%E7%90%86%22%7D&rank=&style_id=40132&topic_id=7712644569263079478"
+        "heat": "794万",
+        "url": "https://www.toutiao.com/trending/7713171423593775625/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713171423593775625%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%22%7D&rank=&style_id=40132&topic_id=7713171423593775625"
       },
       {
         "title": "“冰雪+”释放消费热动能",
         "source": "头条热榜",
-        "heat": "674万",
-        "url": "https://www.toutiao.com/trending/7712846324189708298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712846324189708298%22%2C%22hot_board_impr_id%22%3A%222026112820551855976EA122E39DEFCB90%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%86%B0%E9%9B%AA%2B%E2%80%9D%E9%87%8A%E6%94%BE%E6%B6%88%E8%B4%B9%E7%83%AD%E5%8A%A8%E8%83%BD%22%7D&rank=&style_id=40132&topic_id=7712846324189708298"
+        "heat": "719万",
+        "url": "https://www.toutiao.com/trending/7712846324189708298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712846324189708298%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%86%B0%E9%9B%AA%2B%E2%80%9D%E9%87%8A%E6%94%BE%E6%B6%88%E8%B4%B9%E7%83%AD%E5%8A%A8%E8%83%BD%22%7D&rank=&style_id=40132&topic_id=7712846324189708298"
       },
       {
-        "title": "巴基斯坦将11月25日设为航天纪念日",
+        "title": "司机捡手机要100元辛苦费 乘客报警",
         "source": "头条热榜",
-        "heat": "610万",
-        "url": "https://www.toutiao.com/trending/7712697531935261193/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712697531935261193%22%2C%22hot_board_impr_id%22%3A%222026112820551855976EA122E39DEFCB90%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%B0%8611%E6%9C%8825%E6%97%A5%E8%AE%BE%E4%B8%BA%E8%88%AA%E5%A4%A9%E7%BA%AA%E5%BF%B5%E6%97%A5%22%7D&rank=&style_id=40132&topic_id=7712697531935261193"
+        "heat": "650万",
+        "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034"
       },
       {
-        "title": "珠海籍歼-10C飞行员郭晓军排面拉满",
+        "title": "陈吉宁等被查 中纪委发声",
         "source": "头条热榜",
-        "heat": "552万",
-        "url": "https://www.toutiao.com/trending/7713071548916072987/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713071548916072987%22%2C%22hot_board_impr_id%22%3A%222026112820551855976EA122E39DEFCB90%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8F%A0%E6%B5%B7%E7%B1%8D%E6%AD%BC-10C%E9%A3%9E%E8%A1%8C%E5%91%98%E9%83%AD%E6%99%93%E5%86%9B%E6%8E%92%E9%9D%A2%E6%8B%89%E6%BB%A1%22%7D&rank=&style_id=40132&topic_id=7713071548916072987"
+        "heat": "588万",
+        "url": "https://www.toutiao.com/trending/7713020164392485426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713020164392485426%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%99%88%E5%90%89%E5%AE%81%E7%AD%89%E8%A2%AB%E6%9F%A5+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7713020164392485426"
       },
       {
-        "title": "著名表演艺术家章兰逝世",
+        "title": "霍启山娜然宣布恋情",
         "source": "头条热榜",
-        "heat": "499万",
-        "url": "https://www.toutiao.com/trending/7713077365073035827/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077365073035827%22%2C%22hot_board_impr_id%22%3A%222026112820551855976EA122E39DEFCB90%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%91%97%E5%90%8D%E8%A1%A8%E6%BC%94%E8%89%BA%E6%9C%AF%E5%AE%B6%E7%AB%A0%E5%85%B0%E9%80%9D%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7713077365073035827"
+        "heat": "532万",
+        "url": "https://www.toutiao.com/trending/7713196524175983131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713196524175983131%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%22%7D&rank=&style_id=40132&topic_id=7713196524175983131"
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "releases": {
@@ -1156,7 +1163,7 @@
         "desc": ""
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
+    "updatedAt": "2026-11-28T18:53:02.320Z",
     "stale": false
   },
   "photography": {
@@ -1166,220 +1173,220 @@
   },
   "report": [
     {
-      "name": "news:中新网·要闻",
-      "ok": true,
-      "count": 30,
-      "ms": 644
-    },
-    {
       "name": "sub:美学感知·落日间",
       "ok": true,
       "count": 1,
-      "ms": 1075
+      "ms": 1352
+    },
+    {
+      "name": "news:中新网·要闻",
+      "ok": true,
+      "count": 30,
+      "ms": 1464
     },
     {
       "name": "sub:美学感知·先生制造",
       "ok": true,
       "count": 20,
-      "ms": 93
+      "ms": 86
     },
     {
       "name": "sub:美学感知·海边的西赛罗",
       "ok": true,
       "count": 20,
-      "ms": 95
+      "ms": 87
     },
     {
       "name": "sub:美学感知·莫言读书会",
       "ok": true,
       "count": 20,
-      "ms": 95
-    },
-    {
-      "name": "stock:腾讯行情",
-      "ok": true,
-      "count": 6,
-      "ms": 1841
-    },
-    {
-      "name": "photography:r/streetphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2028
-    },
-    {
-      "name": "photography:r/landscapephotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2029
-    },
-    {
-      "name": "photography:r/FilmPhotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2029
-    },
-    {
-      "name": "photography:r/portraits",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2033
-    },
-    {
-      "name": "photography:r/foodphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2032
-    },
-    {
-      "name": "photography:r/photography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2040
-    },
-    {
-      "name": "news:中新网·国内",
-      "ok": true,
-      "count": 30,
-      "ms": 1452
-    },
-    {
-      "name": "news:中新网·社会",
-      "ok": true,
-      "count": 30,
-      "ms": 10
-    },
-    {
-      "name": "news:中新网·国际",
-      "ok": true,
-      "count": 30,
-      "ms": 10
-    },
-    {
-      "name": "news:知乎日报",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 71
-    },
-    {
-      "name": "inspiration:抖音热搜",
-      "ok": true,
-      "count": 50,
-      "ms": 2403
-    },
-    {
-      "name": "podcast:Apple中国热榜",
-      "ok": true,
-      "count": 10,
-      "ms": 2412
+      "ms": 70
     },
     {
       "name": "ai:量子位",
       "ok": true,
       "count": 10,
-      "ms": 2578
+      "ms": 1615
     },
     {
-      "name": "sanlian:三联生活周刊",
+      "name": "stock:腾讯行情",
       "ok": true,
-      "count": 7,
-      "ms": 2640
+      "count": 6,
+      "ms": 1989
     },
     {
-      "name": "releases:豆瓣·书评",
-      "ok": true,
-      "count": 20,
-      "ms": 3638
+      "name": "photography:r/portraits",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2262
     },
     {
-      "name": "podcast:关注·来都来了",
+      "name": "photography:r/streetphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2268
+    },
+    {
+      "name": "photography:r/landscapephotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2271
+    },
+    {
+      "name": "photography:r/photography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2271
+    },
+    {
+      "name": "photography:r/FilmPhotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2280
+    },
+    {
+      "name": "photography:r/foodphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2281
+    },
+    {
+      "name": "news:中新网·国内",
       "ok": true,
-      "count": 1,
-      "ms": 3885
+      "count": 30,
+      "ms": 1124
+    },
+    {
+      "name": "inspiration:抖音热搜",
+      "ok": true,
+      "count": 50,
+      "ms": 2585
+    },
+    {
+      "name": "news:中新网·社会",
+      "ok": true,
+      "count": 30,
+      "ms": 413
+    },
+    {
+      "name": "podcast:Apple中国热榜",
+      "ok": true,
+      "count": 10,
+      "ms": 3043
+    },
+    {
+      "name": "news:中新网·国际",
+      "ok": true,
+      "count": 30,
+      "ms": 248
     },
     {
       "name": "ai:36氪",
       "ok": false,
       "error": "空结果",
-      "ms": 1576
+      "ms": 1600
+    },
+    {
+      "name": "news:知乎日报",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 154
     },
     {
       "name": "sub:思想文化·豆瓣·书评精选",
       "ok": true,
       "count": 20,
-      "ms": 2867
+      "ms": 2366
     },
     {
       "name": "sub:心理成长·知乎日报",
       "ok": false,
       "error": "fetch failed",
-      "ms": 2
+      "ms": 626
+    },
+    {
+      "name": "podcast:关注·来都来了",
+      "ok": true,
+      "count": 1,
+      "ms": 4720
     },
     {
       "name": "sub:生活方式·中新网·生活",
       "ok": true,
       "count": 10,
-      "ms": 11
+      "ms": 261
     },
     {
       "name": "sub:生活方式·中新网·财经",
       "ok": true,
       "count": 30,
-      "ms": 13
-    },
-    {
-      "name": "inspiration:百度热搜",
-      "ok": true,
-      "count": 51,
-      "ms": 1915
+      "ms": 248
     },
     {
       "name": "news:百度热搜",
       "ok": true,
       "count": 51,
-      "ms": 2217
+      "ms": 2153
+    },
+    {
+      "name": "inspiration:百度热搜",
+      "ok": true,
+      "count": 51,
+      "ms": 2912
     },
     {
       "name": "podcast:关注·不合时宜",
       "ok": true,
       "count": 1,
-      "ms": 500
+      "ms": 783
     },
     {
-      "name": "releases:豆瓣·影评",
+      "name": "releases:豆瓣·书评",
       "ok": true,
       "count": 20,
-      "ms": 1042
+      "ms": 5792
     },
     {
       "name": "inspiration:头条热榜",
       "ok": true,
       "count": 50,
-      "ms": 1128
+      "ms": 1183
     },
     {
-      "name": "inspiration:B站排行",
+      "name": "releases:豆瓣·影评",
       "ok": true,
-      "count": 100,
-      "ms": 704
+      "count": 20,
+      "ms": 1161
     },
     {
       "name": "podcast:关注·文化有限",
       "ok": true,
       "count": 1,
-      "ms": 2638
+      "ms": 1838
     },
     {
       "name": "podcast:关注·忽左忽右",
       "ok": true,
       "count": 1,
-      "ms": 67
+      "ms": 201
+    },
+    {
+      "name": "inspiration:B站排行",
+      "ok": true,
+      "count": 100,
+      "ms": 901
     },
     {
       "name": "podcast:关注·东腔西调",
       "ok": true,
       "count": 1,
-      "ms": 11308
+      "ms": 1778
+    },
+    {
+      "name": "sanlian:三联生活周刊",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 10484
     }
   ]
 }
