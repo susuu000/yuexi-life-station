@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:53:02.320Z",
+  "updatedAt": "2026-11-28T21:42:29.786Z",
   "news": {
     "data": [
       {
@@ -185,7 +185,7 @@
         "summary": ""
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "ai": {
@@ -261,7 +261,7 @@
         "summary": "淡泊名利，实至名归🎉"
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "stock": {
@@ -315,7 +315,7 @@
         "up": true
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "podcastHot": {
@@ -387,26 +387,26 @@
         "summary": "杨天真本真 · 休闲 · Apple 播客中国区排名第 6"
       },
       {
-        "id": "ap-1676099257",
-        "rank": 7,
-        "title": "搞钱女孩",
-        "podcaster": "搞钱女孩小辉",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/d2/5e/54d25e7d-fe19-dcf0-cb4b-85dce4ec10b0/mza_2102588857142453432.jpeg/100x100bb.png",
-        "genre": "社会与文化 / 商务",
-        "date": "Sat, 28 No",
-        "url": "https://podcasts.apple.com/cn/podcast/%E6%90%9E%E9%92%B1%E5%A5%B3%E5%AD%A9/id1676099257",
-        "summary": "搞钱女孩小辉 · 社会与文化/商务 · Apple 播客中国区排名第 7"
-      },
-      {
         "id": "ap-1696511339",
-        "rank": 8,
+        "rank": 7,
         "title": "三个火呛手",
         "podcaster": "思宇_XgEd",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/8f/80/1b8f8010-8750-9367-df51-151ee979e608/mza_15798526298199221184.png/100x100bb.png",
         "genre": "喜剧 / 休闲",
         "date": "Sat, 28 No",
         "url": "https://podcasts.apple.com/cn/podcast/%E4%B8%89%E4%B8%AA%E7%81%AB%E5%91%9B%E6%89%8B/id1696511339",
-        "summary": "思宇_XgEd · 喜剧/休闲 · Apple 播客中国区排名第 8"
+        "summary": "思宇_XgEd · 喜剧/休闲 · Apple 播客中国区排名第 7"
+      },
+      {
+        "id": "ap-1676099257",
+        "rank": 8,
+        "title": "搞钱女孩",
+        "podcaster": "搞钱女孩小辉",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/d2/5e/54d25e7d-fe19-dcf0-cb4b-85dce4ec10b0/mza_2102588857142453432.jpeg/100x100bb.png",
+        "genre": "社会与文化 / 商务",
+        "date": "Sat, 28 No",
+        "url": "https://podcasts.apple.com/cn/podcast/%E6%90%9E%E9%92%B1%E5%A5%B3%E5%AD%A9/id1676099257",
+        "summary": "搞钱女孩小辉 · 社会与文化/商务 · Apple 播客中国区排名第 8"
       },
       {
         "id": "ap-1603580035",
@@ -420,18 +420,18 @@
         "summary": "肥杰 · 喜剧/休闲 · Apple 播客中国区排名第 9"
       },
       {
-        "id": "ap-1770731694",
+        "id": "ap-1498170617",
         "rank": 10,
-        "title": "重重电波",
-        "podcaster": "小烘、王王",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0a/32/d1/0a32d1fa-1069-2ef2-79c0-700f6fb3bae1/mza_1910500795813289961.jpeg/100x100bb.png",
-        "genre": "犯罪纪实",
+        "title": "自我进化论",
+        "podcaster": "颜晓静Athena",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/7e/9f/2c/7e9f2c84-e756-b687-391e-83a27724645d/mza_1150423139010350989.jpg/100x100bb.png",
+        "genre": "休闲 / 教育",
         "date": "Sat, 28 No",
-        "url": "https://podcasts.apple.com/cn/podcast/%E9%87%8D%E9%87%8D%E7%94%B5%E6%B3%A2/id1770731694",
-        "summary": "小烘、王王 · 犯罪纪实 · Apple 播客中国区排名第 10"
+        "url": "https://podcasts.apple.com/cn/podcast/%E8%87%AA%E6%88%91%E8%BF%9B%E5%8C%96%E8%AE%BA/id1498170617",
+        "summary": "颜晓静Athena · 休闲/教育 · Apple 播客中国区排名第 10"
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "podcastFollow": {
@@ -487,34 +487,26 @@
         "url": "https://www.ximalaya.com/sound/1036018712"
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "sanlian": {
     "data": [
       {
-        "id": "sl-187931",
-        "title": "东西哲学的共同呼吁：“认识你自己”",
+        "id": "sl-248120",
+        "title": "鲁迅对于“看客心态”的经典描写",
         "date": "2026-11-28",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=187931&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=248120&currentIdShow=y"
       },
       {
-        "id": "sl-275424",
-        "title": "生死存亡的菜市场，和我们与食物的关系",
+        "id": "sl-274750",
+        "title": "快让我在学校里撒点野",
         "date": "2026-11-28",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=275424&currentIdShow=y"
-      },
-      {
-        "id": "sl-274878",
-        "title": "那事，就那么有意思吗？",
-        "date": "2026-11-28",
-        "source": "三联生活周刊",
-        "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=274878&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=274750&currentIdShow=y"
       },
       {
         "id": "sl-5293",
@@ -549,8 +541,8 @@
         "url": "https://www.lifeweek.com.cn/news?currentId=1523&currentIdShow=y"
       }
     ],
-    "updatedAt": "2026-11-28T12:55:31.918Z",
-    "stale": true
+    "updatedAt": "2026-11-28T21:42:29.786Z",
+    "stale": false
   },
   "subscriptions": {
     "data": {
@@ -742,6 +734,15 @@
             "rating": "很差"
           },
           {
+            "title": "蝶たちの迷宮｜庄生晓梦迷蝴蝶：读《蝶たちの迷宮（蝴蝶们的迷宫）》",
+            "url": "https://book.douban.com/review/17927867/",
+            "date": "2026-11-28",
+            "source": "豆瓣·书评精选",
+            "summary": "",
+            "subject": "蝶たちの迷宮",
+            "rating": "力荐"
+          },
+          {
             "title": "Seeing Is Believing｜2026年了，我们为什么还在看卡尔——借《眼见为凭》谈卡尔的误导艺术",
             "url": "https://book.douban.com/review/17918904/",
             "date": "2026-11-23",
@@ -775,15 +776,6 @@
             "source": "豆瓣·书评精选",
             "summary": "",
             "subject": "月相书",
-            "rating": "力荐"
-          },
-          {
-            "title": "你的来信是我的历险｜译后记",
-            "url": "https://book.douban.com/review/17905111/",
-            "date": "2026-11-16",
-            "source": "豆瓣·书评精选",
-            "summary": "译后记",
-            "subject": "你的来信是我的历险",
             "rating": "力荐"
           },
           {
@@ -877,58 +869,58 @@
         ]
       }
     },
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "inspiration": {
     "data": [
       {
-        "title": "淡人穿出时髦感的冬季穿搭",
+        "title": "俄乌两军冬季战前补给成重中之重",
         "source": "抖音热搜",
-        "heat": "1159万",
-        "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%A9%BF%E5%87%BA%E6%97%B6%E9%AB%A6%E6%84%9F%E7%9A%84%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD"
+        "heat": "1132万",
+        "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%B8%A4%E5%86%9B%E5%86%AC%E5%AD%A3%E6%88%98%E5%89%8D%E8%A1%A5%E7%BB%99%E6%88%90%E9%87%8D%E4%B8%AD%E4%B9%8B%E9%87%8D"
       },
       {
         "title": "U17国足将迎战塞尔维亚",
         "source": "抖音热搜",
-        "heat": "1088万",
+        "heat": "1105万",
         "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
       },
       {
         "title": "神23和神24航天员完成在轨交接",
         "source": "抖音热搜",
-        "heat": "1077万",
+        "heat": "1105万",
         "url": "https://www.douyin.com/search/%E7%A5%9E23%E5%92%8C%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5"
-      },
-      {
-        "title": "俄乌两军冬季战前补给成重中之重",
-        "source": "抖音热搜",
-        "heat": "1053万",
-        "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%B8%A4%E5%86%9B%E5%86%AC%E5%AD%A3%E6%88%98%E5%89%8D%E8%A1%A5%E7%BB%99%E6%88%90%E9%87%8D%E4%B8%AD%E4%B9%8B%E9%87%8D"
-      },
-      {
-        "title": "坐火车的正确打开方式",
-        "source": "抖音热搜",
-        "heat": "999万",
-        "url": "https://www.douyin.com/search/%E5%9D%90%E7%81%AB%E8%BD%A6%E7%9A%84%E6%AD%A3%E7%A1%AE%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"
       },
       {
         "title": "立陶宛高层两天内对台三次发声",
         "source": "抖音热搜",
-        "heat": "983万",
+        "heat": "1104万",
         "url": "https://www.douyin.com/search/%E7%AB%8B%E9%99%B6%E5%AE%9B%E9%AB%98%E5%B1%82%E4%B8%A4%E5%A4%A9%E5%86%85%E5%AF%B9%E5%8F%B0%E4%B8%89%E6%AC%A1%E5%8F%91%E5%A3%B0"
+      },
+      {
+        "title": "巴方官员同巴基斯坦航天员通话",
+        "source": "抖音热搜",
+        "heat": "1036万",
+        "url": "https://www.douyin.com/search/%E5%B7%B4%E6%96%B9%E5%AE%98%E5%91%98%E5%90%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%80%9A%E8%AF%9D"
+      },
+      {
+        "title": "淡人穿出时髦感的冬季穿搭",
+        "source": "抖音热搜",
+        "heat": "1035万",
+        "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%A9%BF%E5%87%BA%E6%97%B6%E9%AB%A6%E6%84%9F%E7%9A%84%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD"
+      },
+      {
+        "title": "坐火车的正确打开方式",
+        "source": "抖音热搜",
+        "heat": "920万",
+        "url": "https://www.douyin.com/search/%E5%9D%90%E7%81%AB%E8%BD%A6%E7%9A%84%E6%AD%A3%E7%A1%AE%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"
       },
       {
         "title": "拿破仑夹克轻松拿捏秋冬混搭风",
         "source": "抖音热搜",
-        "heat": "871万",
+        "heat": "916万",
         "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
-      },
-      {
-        "title": "冬天来一口榴莲炒冰夯爆了",
-        "source": "抖音热搜",
-        "heat": "861万",
-        "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E6%9D%A5%E4%B8%80%E5%8F%A3%E6%A6%B4%E8%8E%B2%E7%82%92%E5%86%B0%E5%A4%AF%E7%88%86%E4%BA%86"
       },
       {
         "title": "从“深圳时间”到“天宫”迎客",
@@ -969,41 +961,41 @@
       {
         "title": "我军45架艘次军机舰船位台岛周边活动",
         "source": "头条热榜",
-        "heat": "878万",
-        "url": "https://www.toutiao.com/trending/7713080906977886746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713080906977886746%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%88%91%E5%86%9B45%E6%9E%B6%E8%89%98%E6%AC%A1%E5%86%9B%E6%9C%BA%E8%88%B0%E8%88%B9%E4%BD%8D%E5%8F%B0%E5%B2%9B%E5%91%A8%E8%BE%B9%E6%B4%BB%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7713080906977886746"
+        "heat": "935万",
+        "url": "https://www.toutiao.com/trending/7713080906977886746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713080906977886746%22%2C%22hot_board_impr_id%22%3A%22202611290542279A14109FC57BD67EB209%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%88%91%E5%86%9B45%E6%9E%B6%E8%89%98%E6%AC%A1%E5%86%9B%E6%9C%BA%E8%88%B0%E8%88%B9%E4%BD%8D%E5%8F%B0%E5%B2%9B%E5%91%A8%E8%BE%B9%E6%B4%BB%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7713080906977886746"
       },
       {
-        "title": "英语科目何去何从",
+        "title": "52人摘橘仅留10元警方提级办理",
         "source": "头条热榜",
-        "heat": "794万",
-        "url": "https://www.toutiao.com/trending/7713171423593775625/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713171423593775625%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%22%7D&rank=&style_id=40132&topic_id=7713171423593775625"
+        "heat": "846万",
+        "url": "https://www.toutiao.com/trending/7712644569263079478/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712644569263079478%22%2C%22hot_board_impr_id%22%3A%22202611290542279A14109FC57BD67EB209%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2252%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E8%AD%A6%E6%96%B9%E6%8F%90%E7%BA%A7%E5%8A%9E%E7%90%86%22%7D&rank=&style_id=40132&topic_id=7712644569263079478"
       },
       {
         "title": "“冰雪+”释放消费热动能",
         "source": "头条热榜",
-        "heat": "719万",
-        "url": "https://www.toutiao.com/trending/7712846324189708298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712846324189708298%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%86%B0%E9%9B%AA%2B%E2%80%9D%E9%87%8A%E6%94%BE%E6%B6%88%E8%B4%B9%E7%83%AD%E5%8A%A8%E8%83%BD%22%7D&rank=&style_id=40132&topic_id=7712846324189708298"
-      },
-      {
-        "title": "司机捡手机要100元辛苦费 乘客报警",
-        "source": "头条热榜",
-        "heat": "650万",
-        "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034"
+        "heat": "765万",
+        "url": "https://www.toutiao.com/trending/7712846324189708298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712846324189708298%22%2C%22hot_board_impr_id%22%3A%22202611290542279A14109FC57BD67EB209%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%86%B0%E9%9B%AA%2B%E2%80%9D%E9%87%8A%E6%94%BE%E6%B6%88%E8%B4%B9%E7%83%AD%E5%8A%A8%E8%83%BD%22%7D&rank=&style_id=40132&topic_id=7712846324189708298"
       },
       {
         "title": "陈吉宁等被查 中纪委发声",
         "source": "头条热榜",
-        "heat": "588万",
-        "url": "https://www.toutiao.com/trending/7713020164392485426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713020164392485426%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%99%88%E5%90%89%E5%AE%81%E7%AD%89%E8%A2%AB%E6%9F%A5+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7713020164392485426"
+        "heat": "692万",
+        "url": "https://www.toutiao.com/trending/7713020164392485426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713020164392485426%22%2C%22hot_board_impr_id%22%3A%22202611290542279A14109FC57BD67EB209%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%99%88%E5%90%89%E5%AE%81%E7%AD%89%E8%A2%AB%E6%9F%A5+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7713020164392485426"
+      },
+      {
+        "title": "英语科目何去何从",
+        "source": "头条热榜",
+        "heat": "627万",
+        "url": "https://www.toutiao.com/trending/7713171423593775625/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713171423593775625%22%2C%22hot_board_impr_id%22%3A%22202611290542279A14109FC57BD67EB209%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%22%7D&rank=&style_id=40132&topic_id=7713171423593775625"
       },
       {
         "title": "霍启山娜然宣布恋情",
         "source": "头条热榜",
-        "heat": "532万",
-        "url": "https://www.toutiao.com/trending/7713196524175983131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713196524175983131%22%2C%22hot_board_impr_id%22%3A%2220261129025258C2E43003A7C50F8BFF36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%22%7D&rank=&style_id=40132&topic_id=7713196524175983131"
+        "heat": "567万",
+        "url": "https://www.toutiao.com/trending/7713196524175983131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713196524175983131%22%2C%22hot_board_impr_id%22%3A%22202611290542279A14109FC57BD67EB209%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%22%7D&rank=&style_id=40132&topic_id=7713196524175983131"
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "releases": {
@@ -1027,6 +1019,17 @@
         "summary": "",
         "subject": "中国菜市场",
         "rating": "很差",
+        "type": "book",
+        "desc": ""
+      },
+      {
+        "title": "蝶たちの迷宮｜庄生晓梦迷蝴蝶：读《蝶たちの迷宮（蝴蝶们的迷宫）》",
+        "url": "https://book.douban.com/review/17927867/",
+        "date": "2026-11-28",
+        "source": "豆瓣·书评",
+        "summary": "",
+        "subject": "蝶たちの迷宮",
+        "rating": "力荐",
         "type": "book",
         "desc": ""
       },
@@ -1073,17 +1076,6 @@
         "rating": "力荐",
         "type": "book",
         "desc": ""
-      },
-      {
-        "title": "你的来信是我的历险｜译后记",
-        "url": "https://book.douban.com/review/17905111/",
-        "date": "2026-11-16",
-        "source": "豆瓣·书评",
-        "summary": "译后记",
-        "subject": "你的来信是我的历险",
-        "rating": "力荐",
-        "type": "book",
-        "desc": "译后记"
       },
       {
         "title": "如果痛苦是重力｜我们要阅读更多｜《如果痛苦是重力》编辑手记",
@@ -1163,7 +1155,7 @@
         "desc": ""
       }
     ],
-    "updatedAt": "2026-11-28T18:53:02.320Z",
+    "updatedAt": "2026-11-28T21:42:29.786Z",
     "stale": false
   },
   "photography": {
@@ -1173,220 +1165,220 @@
   },
   "report": [
     {
-      "name": "sub:美学感知·落日间",
-      "ok": true,
-      "count": 1,
-      "ms": 1352
-    },
-    {
       "name": "news:中新网·要闻",
       "ok": true,
       "count": 30,
-      "ms": 1464
-    },
-    {
-      "name": "sub:美学感知·先生制造",
-      "ok": true,
-      "count": 20,
-      "ms": 86
-    },
-    {
-      "name": "sub:美学感知·海边的西赛罗",
-      "ok": true,
-      "count": 20,
-      "ms": 87
-    },
-    {
-      "name": "sub:美学感知·莫言读书会",
-      "ok": true,
-      "count": 20,
-      "ms": 70
-    },
-    {
-      "name": "ai:量子位",
-      "ok": true,
-      "count": 10,
-      "ms": 1615
-    },
-    {
-      "name": "stock:腾讯行情",
-      "ok": true,
-      "count": 6,
-      "ms": 1989
+      "ms": 868
     },
     {
       "name": "photography:r/portraits",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2262
+      "ms": 1570
     },
     {
-      "name": "photography:r/streetphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2268
+      "name": "sub:美学感知·落日间",
+      "ok": true,
+      "count": 1,
+      "ms": 1585
     },
     {
       "name": "photography:r/landscapephotography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2271
+      "ms": 1582
+    },
+    {
+      "name": "photography:r/streetphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1583
     },
     {
       "name": "photography:r/photography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2271
+      "ms": 1594
     },
     {
       "name": "photography:r/FilmPhotography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2280
-    },
-    {
-      "name": "photography:r/foodphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2281
+      "ms": 1598
     },
     {
       "name": "news:中新网·国内",
       "ok": true,
       "count": 30,
-      "ms": 1124
+      "ms": 784
     },
     {
-      "name": "inspiration:抖音热搜",
-      "ok": true,
-      "count": 50,
-      "ms": 2585
+      "name": "photography:r/foodphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1601
     },
     {
       "name": "news:中新网·社会",
       "ok": true,
       "count": 30,
-      "ms": 413
+      "ms": 7
     },
     {
-      "name": "podcast:Apple中国热榜",
+      "name": "sub:美学感知·先生制造",
+      "ok": true,
+      "count": 20,
+      "ms": 129
+    },
+    {
+      "name": "sub:美学感知·海边的西赛罗",
+      "ok": true,
+      "count": 20,
+      "ms": 88
+    },
+    {
+      "name": "ai:量子位",
       "ok": true,
       "count": 10,
-      "ms": 3043
+      "ms": 1831
+    },
+    {
+      "name": "sub:美学感知·莫言读书会",
+      "ok": true,
+      "count": 20,
+      "ms": 84
     },
     {
       "name": "news:中新网·国际",
       "ok": true,
       "count": 30,
-      "ms": 248
+      "ms": 488
     },
     {
-      "name": "ai:36氪",
-      "ok": false,
-      "error": "空结果",
-      "ms": 1600
+      "name": "stock:腾讯行情",
+      "ok": true,
+      "count": 6,
+      "ms": 2145
     },
     {
       "name": "news:知乎日报",
       "ok": false,
       "error": "fetch failed",
-      "ms": 154
+      "ms": 153
     },
     {
-      "name": "sub:思想文化·豆瓣·书评精选",
+      "name": "inspiration:抖音热搜",
       "ok": true,
-      "count": 20,
-      "ms": 2366
+      "count": 50,
+      "ms": 2597
     },
     {
-      "name": "sub:心理成长·知乎日报",
+      "name": "sanlian:三联生活周刊",
+      "ok": true,
+      "count": 6,
+      "ms": 2919
+    },
+    {
+      "name": "podcast:Apple中国热榜",
+      "ok": true,
+      "count": 10,
+      "ms": 2953
+    },
+    {
+      "name": "ai:36氪",
       "ok": false,
-      "error": "fetch failed",
-      "ms": 626
+      "error": "空结果",
+      "ms": 1145
     },
     {
       "name": "podcast:关注·来都来了",
       "ok": true,
       "count": 1,
-      "ms": 4720
-    },
-    {
-      "name": "sub:生活方式·中新网·生活",
-      "ok": true,
-      "count": 10,
-      "ms": 261
-    },
-    {
-      "name": "sub:生活方式·中新网·财经",
-      "ok": true,
-      "count": 30,
-      "ms": 248
-    },
-    {
-      "name": "news:百度热搜",
-      "ok": true,
-      "count": 51,
-      "ms": 2153
-    },
-    {
-      "name": "inspiration:百度热搜",
-      "ok": true,
-      "count": 51,
-      "ms": 2912
-    },
-    {
-      "name": "podcast:关注·不合时宜",
-      "ok": true,
-      "count": 1,
-      "ms": 783
+      "ms": 2999
     },
     {
       "name": "releases:豆瓣·书评",
       "ok": true,
       "count": 20,
-      "ms": 5792
+      "ms": 3580
     },
     {
-      "name": "inspiration:头条热榜",
+      "name": "sub:思想文化·豆瓣·书评精选",
       "ok": true,
-      "count": 50,
-      "ms": 1183
+      "count": 20,
+      "ms": 2328
     },
     {
       "name": "releases:豆瓣·影评",
       "ok": true,
       "count": 20,
-      "ms": 1161
+      "ms": 781
+    },
+    {
+      "name": "sub:心理成长·知乎日报",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 397
+    },
+    {
+      "name": "sub:生活方式·中新网·生活",
+      "ok": true,
+      "count": 10,
+      "ms": 254
+    },
+    {
+      "name": "sub:生活方式·中新网·财经",
+      "ok": true,
+      "count": 30,
+      "ms": 7
+    },
+    {
+      "name": "podcast:关注·不合时宜",
+      "ok": true,
+      "count": 1,
+      "ms": 2151
+    },
+    {
+      "name": "news:百度热搜",
+      "ok": true,
+      "count": 51,
+      "ms": 3272
+    },
+    {
+      "name": "inspiration:百度热搜",
+      "ok": true,
+      "count": 51,
+      "ms": 2937
+    },
+    {
+      "name": "inspiration:头条热榜",
+      "ok": true,
+      "count": 50,
+      "ms": 902
     },
     {
       "name": "podcast:关注·文化有限",
       "ok": true,
       "count": 1,
-      "ms": 1838
+      "ms": 1773
     },
     {
       "name": "podcast:关注·忽左忽右",
       "ok": true,
       "count": 1,
-      "ms": 201
+      "ms": 181
     },
     {
       "name": "inspiration:B站排行",
       "ok": true,
       "count": 100,
-      "ms": 901
+      "ms": 795
     },
     {
       "name": "podcast:关注·东腔西调",
       "ok": true,
       "count": 1,
-      "ms": 1778
-    },
-    {
-      "name": "sanlian:三联生活周刊",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 10484
+      "ms": 1001
     }
   ]
 }
