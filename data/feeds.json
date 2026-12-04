@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:41:28.673Z",
+  "updatedAt": "2026-12-04T21:58:56.141Z",
   "news": {
     "data": [
       {
@@ -178,11 +178,32 @@
         "summary": ""
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "ai": {
     "data": [
+      {
+        "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+        "url": "https://www.qbitai.com/2026/12/515055.html",
+        "date": "2026-12-04",
+        "source": "量子位",
+        "summary": "全日制博士生可获18万/年助学金"
+      },
+      {
+        "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+        "url": "https://www.qbitai.com/2026/12/515034.html",
+        "date": "2026-12-04",
+        "source": "量子位",
+        "summary": "终于放大招了"
+      },
+      {
+        "title": "坏了，现在连OpenAI也融不到钱了。。。",
+        "url": "https://www.qbitai.com/2026/12/515022.html",
+        "date": "2026-12-04",
+        "source": "量子位",
+        "summary": ""
+      },
       {
         "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
         "url": "https://www.qbitai.com/2026/12/515018.html",
@@ -212,27 +233,6 @@
         "summary": "许华哲创业最新交卷"
       },
       {
-        "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-        "url": "https://www.qbitai.com/2026/12/514888.html",
-        "date": "2026-12-04",
-        "source": "量子位",
-        "summary": "让认知与“感知行动”高效协作"
-      },
-      {
-        "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-        "url": "https://www.qbitai.com/2026/12/514860.html",
-        "date": "2026-12-03",
-        "source": "量子位",
-        "summary": ""
-      },
-      {
-        "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-        "url": "https://www.qbitai.com/2026/12/514845.html",
-        "date": "2026-12-03",
-        "source": "量子位",
-        "summary": "奇点真的存在"
-      },
-      {
         "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
         "url": "https://www.qbitai.com/2026/12/514970.html",
         "date": "2026-12-04",
@@ -254,7 +254,7 @@
         "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资"
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "stock": {
@@ -308,7 +308,7 @@
         "up": false
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "podcastHot": {
@@ -424,7 +424,7 @@
         "summary": "小烘、王王 · 犯罪纪实 · Apple 播客中国区排名第 10"
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "podcastFollow": {
@@ -480,7 +480,7 @@
         "url": "https://www.ximalaya.com/sound/1038207909"
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "sanlian": {
@@ -551,7 +551,7 @@
       }
     ],
     "updatedAt": "2026-12-04T19:41:28.673Z",
-    "stale": false
+    "stale": true
   },
   "subscriptions": {
     "data": {
@@ -759,21 +759,12 @@
             "rating": "力荐"
           },
           {
-            "title": "美术、神话与祭祀｜重审张光直“萨满主义论”",
-            "url": "https://book.douban.com/review/17935495/",
-            "date": "2026-12-02",
-            "source": "豆瓣·书评精选",
-            "summary": "",
-            "subject": "美术、神话与祭祀",
-            "rating": "还行"
-          },
-          {
-            "title": "『石球城』殺人事件｜新本格的活化石，黄金时代的延续",
-            "url": "https://book.douban.com/review/17937108/",
+            "title": "其他重要的人｜友谊地久天长",
+            "url": "https://book.douban.com/review/17937336/",
             "date": "2026-12-03",
             "source": "豆瓣·书评精选",
-            "summary": "又快到",
-            "subject": "『石球城』殺人事件",
+            "summary": "2026年对我而言最重要的阅读之一。读到结语部分，作者说在恋爱关系刚开始时，很多人就已经在想象与对方共度余生的场景，却不会在认识新朋友时“学会如何展望与对方共有的未来”——过去两天里我一直在回味这句话。与其说我希望找到什么人去实践基于友谊的共居生活，不如说我只是不愿否定自己最本",
+            "subject": "其他重要的人",
             "rating": "力荐"
           },
           {
@@ -786,21 +777,30 @@
             "rating": "力荐"
           },
           {
-            "title": "蝶たちの迷宮｜庄生晓梦迷蝴蝶：读《蝶たちの迷宮（蝴蝶们的迷宫）》",
-            "url": "https://book.douban.com/review/17927867/",
-            "date": "2026-11-28",
+            "title": "美术、神话与祭祀｜重审张光直“萨满主义论”",
+            "url": "https://book.douban.com/review/17935495/",
+            "date": "2026-12-02",
             "source": "豆瓣·书评精选",
             "summary": "",
-            "subject": "蝶たちの迷宮",
+            "subject": "美术、神话与祭祀",
+            "rating": "还行"
+          },
+          {
+            "title": "写作与生活｜书摘｜这一天实在太美了，以至于我把我的这一天送给了你。",
+            "url": "https://book.douban.com/review/17937533/",
+            "date": "2026-12-03",
+            "source": "豆瓣·书评精选",
+            "summary": "时隔三",
+            "subject": "写作与生活",
             "rating": "力荐"
           },
           {
-            "title": "导入としての现象学｜千禧年马克思",
-            "url": "https://book.douban.com/review/17930854/",
-            "date": "2026-11-30",
+            "title": "『石球城』殺人事件｜新本格的活化石，黄金时代的延续",
+            "url": "https://book.douban.com/review/17937108/",
+            "date": "2026-12-03",
             "source": "豆瓣·书评精选",
-            "summary": "Le Millénaire（千禧年）",
-            "subject": "导入としての现象学",
+            "summary": "又快到",
+            "subject": "『石球城』殺人事件",
             "rating": "力荐"
           }
         ]
@@ -885,58 +885,58 @@
         ]
       }
     },
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "inspiration": {
     "data": [
       {
-        "title": "特斯拉FSD面向中国大陆开放",
-        "source": "抖音热搜",
-        "heat": "1151万",
-        "url": "https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE"
-      },
-      {
         "title": "俄罗斯一核中心突发“严重意外”",
         "source": "抖音热搜",
-        "heat": "1130万",
+        "heat": "1156万",
         "url": "https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D"
+      },
+      {
+        "title": "特斯拉FSD面向中国大陆开放",
+        "source": "抖音热搜",
+        "heat": "1152万",
+        "url": "https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE"
       },
       {
         "title": "勇毅前行开新局",
         "source": "抖音热搜",
-        "heat": "1119万",
+        "heat": "1144万",
         "url": "https://www.douyin.com/search/%E5%8B%87%E6%AF%85%E5%89%8D%E8%A1%8C%E5%BC%80%E6%96%B0%E5%B1%80"
-      },
-      {
-        "title": "金铲铲棱彩音乐盛典阵容攻略",
-        "source": "抖音热搜",
-        "heat": "1086万",
-        "url": "https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5"
       },
       {
         "title": "美国11月非农就业数据远低于预期",
         "source": "抖音热搜",
-        "heat": "1024万",
+        "heat": "1143万",
         "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%BF%9C%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F"
       },
       {
-        "title": "蔡天凤案3人被判终身监禁",
+        "title": "阿尔山冬日不冻河奇景",
         "source": "抖音热搜",
-        "heat": "1023万",
-        "url": "https://www.douyin.com/search/%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%883%E4%BA%BA%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81"
-      },
-      {
-        "title": "星布谷地正式上线",
-        "source": "抖音热搜",
-        "heat": "902万",
-        "url": "https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF"
+        "heat": "1080万",
+        "url": "https://www.douyin.com/search/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%86%AC%E6%97%A5%E4%B8%8D%E5%86%BB%E6%B2%B3%E5%A5%87%E6%99%AF"
       },
       {
         "title": "原神7.3版本前瞻",
         "source": "抖音热搜",
-        "heat": "898万",
+        "heat": "1069万",
         "url": "https://www.douyin.com/search/%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB"
+      },
+      {
+        "title": "黄仁勋听证会上多次称我不记得",
+        "source": "抖音热搜",
+        "heat": "955万",
+        "url": "https://www.douyin.com/search/%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E4%B8%8A%E5%A4%9A%E6%AC%A1%E7%A7%B0%E6%88%91%E4%B8%8D%E8%AE%B0%E5%BE%97"
+      },
+      {
+        "title": "金铲铲棱彩音乐盛典阵容攻略",
+        "source": "抖音热搜",
+        "heat": "927万",
+        "url": "https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5"
       },
       {
         "title": "山不再高 路不再长",
@@ -977,41 +977,41 @@
       {
         "title": "中小学幼儿园全面设置警察护学岗",
         "source": "头条热榜",
-        "heat": "1568万",
-        "url": "https://www.toutiao.com/trending/7715370296655561267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715370296655561267%22%2C%22hot_board_impr_id%22%3A%2220261205034125EACFF14B5CF0DE56497C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E8%AD%A6%E5%AF%9F%E6%8A%A4%E5%AD%A6%E5%B2%97%22%7D&rank=&style_id=40132&topic_id=7715370296655561267"
+        "heat": "1609万",
+        "url": "https://www.toutiao.com/trending/7715370296655561267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715370296655561267%22%2C%22hot_board_impr_id%22%3A%2220261205055850EF9258890C5F4A8E5A8E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E8%AD%A6%E5%AF%9F%E6%8A%A4%E5%AD%A6%E5%B2%97%22%7D&rank=&style_id=40132&topic_id=7715370296655561267"
       },
       {
         "title": "黄仁勋听证会特朗普都看不下去了",
         "source": "头条热榜",
-        "heat": "1419万",
-        "url": "https://www.toutiao.com/trending/7715360024729636378/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715360024729636378%22%2C%22hot_board_impr_id%22%3A%2220261205034125EACFF14B5CF0DE56497C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E9%83%BD%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7715360024729636378"
+        "heat": "1455万",
+        "url": "https://www.toutiao.com/trending/7715360024729636378/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715360024729636378%22%2C%22hot_board_impr_id%22%3A%2220261205055850EF9258890C5F4A8E5A8E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E9%83%BD%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7715360024729636378"
       },
       {
         "title": "中国纺织智造赋能海外传统产业升级",
         "source": "头条热榜",
-        "heat": "1284万",
+        "heat": "1317万",
         "url": "https://www.toutiao.com/article/7715357820794847787"
       },
       {
         "title": "九阳股份否认收购腾讯阿里",
         "source": "头条热榜",
-        "heat": "1162万",
-        "url": "https://www.toutiao.com/trending/7714512243525828644/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714512243525828644%22%2C%22hot_board_impr_id%22%3A%2220261205034125EACFF14B5CF0DE56497C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%E5%90%A6%E8%AE%A4%E6%94%B6%E8%B4%AD%E8%85%BE%E8%AE%AF%E9%98%BF%E9%87%8C%22%7D&rank=&style_id=40132&topic_id=7714512243525828644"
+        "heat": "1192万",
+        "url": "https://www.toutiao.com/trending/7714512243525828644/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714512243525828644%22%2C%22hot_board_impr_id%22%3A%2220261205055850EF9258890C5F4A8E5A8E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%E5%90%A6%E8%AE%A4%E6%94%B6%E8%B4%AD%E8%85%BE%E8%AE%AF%E9%98%BF%E9%87%8C%22%7D&rank=&style_id=40132&topic_id=7714512243525828644"
       },
       {
-        "title": "微信禁止账号多开",
+        "title": "意大利海边发现中国女留学生遗体",
         "source": "头条热榜",
-        "heat": "1051万",
-        "url": "https://www.toutiao.com/trending/7715028274376704522/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715028274376704522%22%2C%22hot_board_impr_id%22%3A%2220261205034125EACFF14B5CF0DE56497C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BE%AE%E4%BF%A1%E7%A6%81%E6%AD%A2%E8%B4%A6%E5%8F%B7%E5%A4%9A%E5%BC%80%22%7D&rank=&style_id=40132&topic_id=7715028274376704522"
+        "heat": "1078万",
+        "url": "https://www.toutiao.com/trending/7714861901365068339/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714861901365068339%22%2C%22hot_board_impr_id%22%3A%2220261205055850EF9258890C5F4A8E5A8E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%84%8F%E5%A4%A7%E5%88%A9%E6%B5%B7%E8%BE%B9%E5%8F%91%E7%8E%B0%E4%B8%AD%E5%9B%BD%E5%A5%B3%E7%95%99%E5%AD%A6%E7%94%9F%E9%81%97%E4%BD%93%22%7D&rank=&style_id=40132&topic_id=7714861901365068339"
       },
       {
-        "title": "近百人抬1.5吨变压器上泰山",
+        "title": "误会大爷地铁偷拍两女子道歉",
         "source": "头条热榜",
-        "heat": "951万",
-        "url": "https://www.toutiao.com/trending/7715083478405120522/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715083478405120522%22%2C%22hot_board_impr_id%22%3A%2220261205034125EACFF14B5CF0DE56497C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%91%E7%99%BE%E4%BA%BA%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E4%B8%8A%E6%B3%B0%E5%B1%B1%22%7D&rank=&style_id=40132&topic_id=7715083478405120522"
+        "heat": "976万",
+        "url": "https://www.toutiao.com/trending/7715302351736979978/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715302351736979978%22%2C%22hot_board_impr_id%22%3A%2220261205055850EF9258890C5F4A8E5A8E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%AF%E4%BC%9A%E5%A4%A7%E7%88%B7%E5%9C%B0%E9%93%81%E5%81%B7%E6%8B%8D%E4%B8%A4%E5%A5%B3%E5%AD%90%E9%81%93%E6%AD%89%22%7D&rank=&style_id=40132&topic_id=7715302351736979978"
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "releases": {
@@ -1050,26 +1050,15 @@
         "desc": ""
       },
       {
-        "title": "美术、神话与祭祀｜重审张光直“萨满主义论”",
-        "url": "https://book.douban.com/review/17935495/",
-        "date": "2026-12-02",
-        "source": "豆瓣·书评",
-        "summary": "",
-        "subject": "美术、神话与祭祀",
-        "rating": "还行",
-        "type": "book",
-        "desc": ""
-      },
-      {
-        "title": "『石球城』殺人事件｜新本格的活化石，黄金时代的延续",
-        "url": "https://book.douban.com/review/17937108/",
+        "title": "其他重要的人｜友谊地久天长",
+        "url": "https://book.douban.com/review/17937336/",
         "date": "2026-12-03",
         "source": "豆瓣·书评",
-        "summary": "又快到",
-        "subject": "『石球城』殺人事件",
+        "summary": "2026年对我而言最重要的阅读之一。读到结语部分，作者说在恋爱关系刚开始时，很多人就已经在想象与对方共度余生的场景，却不会在认识新朋友时“学会如何展望与对方共有的未来”——过去两天里我一直在回味这句话。与其说我希望找到什么人去实践基于友谊的共居生活，不如说我只是不愿否定自己最本",
+        "subject": "其他重要的人",
         "rating": "力荐",
         "type": "book",
-        "desc": "又快到"
+        "desc": "2026年对我而言最重要的阅读之一。读到结语部分，作者说在恋爱关系刚开始时，很多人就已经在想象与对方共度余生的场景，却不会在认识新朋友时“学会如何展望与对方共有的未来”——过去两天里我一直在回味这句话。与其说我希望找到什么人去实践基于友谊的共居生活，不如说我只是不愿否定自己最本"
       },
       {
         "title": "教汉语｜编辑手记 | 一种事无巨细的书写今天仍被需要吗？",
@@ -1083,26 +1072,37 @@
         "desc": ""
       },
       {
-        "title": "蝶たちの迷宮｜庄生晓梦迷蝴蝶：读《蝶たちの迷宮（蝴蝶们的迷宫）》",
-        "url": "https://book.douban.com/review/17927867/",
-        "date": "2026-11-28",
+        "title": "美术、神话与祭祀｜重审张光直“萨满主义论”",
+        "url": "https://book.douban.com/review/17935495/",
+        "date": "2026-12-02",
         "source": "豆瓣·书评",
         "summary": "",
-        "subject": "蝶たちの迷宮",
-        "rating": "力荐",
+        "subject": "美术、神话与祭祀",
+        "rating": "还行",
         "type": "book",
         "desc": ""
       },
       {
-        "title": "导入としての现象学｜千禧年马克思",
-        "url": "https://book.douban.com/review/17930854/",
-        "date": "2026-11-30",
+        "title": "写作与生活｜书摘｜这一天实在太美了，以至于我把我的这一天送给了你。",
+        "url": "https://book.douban.com/review/17937533/",
+        "date": "2026-12-03",
         "source": "豆瓣·书评",
-        "summary": "Le Millénaire（千禧年）",
-        "subject": "导入としての现象学",
+        "summary": "时隔三",
+        "subject": "写作与生活",
         "rating": "力荐",
         "type": "book",
-        "desc": "Le Millénaire（千禧年）"
+        "desc": "时隔三"
+      },
+      {
+        "title": "『石球城』殺人事件｜新本格的活化石，黄金时代的延续",
+        "url": "https://book.douban.com/review/17937108/",
+        "date": "2026-12-03",
+        "source": "豆瓣·书评",
+        "summary": "又快到",
+        "subject": "『石球城』殺人事件",
+        "rating": "力荐",
+        "type": "book",
+        "desc": "又快到"
       },
       {
         "title": "此刻的生活｜低配版《三十而已》，把顾佳那条线抠出来重贴，还贴得昏黄又聒噪",
@@ -1171,7 +1171,7 @@
         "desc": "博士用"
       }
     ],
-    "updatedAt": "2026-12-04T19:41:28.673Z",
+    "updatedAt": "2026-12-04T21:58:56.141Z",
     "stale": false
   },
   "photography": {
@@ -1184,217 +1184,217 @@
       "name": "news:中新网·要闻",
       "ok": true,
       "count": 30,
-      "ms": 511
+      "ms": 458
     },
     {
       "name": "sub:美学感知·落日间",
       "ok": true,
       "count": 1,
-      "ms": 1441
-    },
-    {
-      "name": "stock:腾讯行情",
-      "ok": true,
-      "count": 6,
-      "ms": 1483
+      "ms": 1280
     },
     {
       "name": "sub:美学感知·先生制造",
       "ok": true,
       "count": 20,
-      "ms": 215
-    },
-    {
-      "name": "photography:r/portraits",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1751
-    },
-    {
-      "name": "photography:r/landscapephotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1771
-    },
-    {
-      "name": "photography:r/streetphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1771
-    },
-    {
-      "name": "photography:r/FilmPhotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1777
+      "ms": 125
     },
     {
       "name": "sub:美学感知·海边的西赛罗",
       "ok": true,
       "count": 20,
-      "ms": 137
-    },
-    {
-      "name": "photography:r/photography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1789
-    },
-    {
-      "name": "photography:r/foodphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1800
-    },
-    {
-      "name": "news:中新网·国内",
-      "ok": true,
-      "count": 30,
-      "ms": 1359
+      "ms": 122
     },
     {
       "name": "sub:美学感知·莫言读书会",
       "ok": true,
       "count": 20,
-      "ms": 133
+      "ms": 121
     },
     {
-      "name": "ai:量子位",
+      "name": "photography:r/portraits",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1692
+    },
+    {
+      "name": "photography:r/streetphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1696
+    },
+    {
+      "name": "photography:r/FilmPhotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1695
+    },
+    {
+      "name": "photography:r/landscapephotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1698
+    },
+    {
+      "name": "photography:r/foodphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1696
+    },
+    {
+      "name": "news:中新网·国内",
       "ok": true,
-      "count": 10,
-      "ms": 1968
+      "count": 30,
+      "ms": 1296
+    },
+    {
+      "name": "photography:r/photography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1700
     },
     {
       "name": "news:中新网·社会",
       "ok": true,
       "count": 30,
-      "ms": 230
+      "ms": 8
     },
     {
       "name": "news:中新网·国际",
       "ok": true,
       "count": 30,
-      "ms": 15
+      "ms": 9
+    },
+    {
+      "name": "stock:腾讯行情",
+      "ok": true,
+      "count": 6,
+      "ms": 1944
+    },
+    {
+      "name": "ai:量子位",
+      "ok": true,
+      "count": 10,
+      "ms": 1983
     },
     {
       "name": "news:知乎日报",
       "ok": false,
       "error": "fetch failed",
-      "ms": 483
+      "ms": 448
     },
     {
       "name": "inspiration:抖音热搜",
       "ok": true,
       "count": 50,
-      "ms": 2643
-    },
-    {
-      "name": "sanlian:三联生活周刊",
-      "ok": true,
-      "count": 8,
-      "ms": 2956
-    },
-    {
-      "name": "releases:豆瓣·书评",
-      "ok": true,
-      "count": 20,
-      "ms": 3095
+      "ms": 2233
     },
     {
       "name": "ai:36氪",
       "ok": false,
       "error": "空结果",
-      "ms": 1155
-    },
-    {
-      "name": "podcast:Apple中国热榜",
-      "ok": true,
-      "count": 10,
-      "ms": 3307
+      "ms": 1086
     },
     {
       "name": "podcast:关注·来都来了",
       "ok": true,
       "count": 1,
-      "ms": 3427
+      "ms": 3160
+    },
+    {
+      "name": "podcast:Apple中国热榜",
+      "ok": true,
+      "count": 10,
+      "ms": 3558
+    },
+    {
+      "name": "releases:豆瓣·书评",
+      "ok": true,
+      "count": 20,
+      "ms": 3618
     },
     {
       "name": "sub:思想文化·豆瓣·书评精选",
       "ok": true,
       "count": 20,
-      "ms": 1802
-    },
-    {
-      "name": "sub:心理成长·知乎日报",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 33
-    },
-    {
-      "name": "releases:豆瓣·影评",
-      "ok": true,
-      "count": 20,
-      "ms": 845
-    },
-    {
-      "name": "sub:生活方式·中新网·生活",
-      "ok": true,
-      "count": 15,
-      "ms": 229
-    },
-    {
-      "name": "sub:生活方式·中新网·财经",
-      "ok": true,
-      "count": 30,
-      "ms": 15
+      "ms": 2266
     },
     {
       "name": "inspiration:百度热搜",
       "ok": true,
       "count": 51,
-      "ms": 1491
+      "ms": 1705
     },
     {
       "name": "news:百度热搜",
       "ok": true,
       "count": 51,
-      "ms": 1623
+      "ms": 1779
+    },
+    {
+      "name": "sub:心理成长·知乎日报",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 86
+    },
+    {
+      "name": "sub:生活方式·中新网·生活",
+      "ok": true,
+      "count": 15,
+      "ms": 9
+    },
+    {
+      "name": "sub:生活方式·中新网·财经",
+      "ok": true,
+      "count": 30,
+      "ms": 8
     },
     {
       "name": "podcast:关注·不合时宜",
       "ok": true,
       "count": 1,
-      "ms": 1471
+      "ms": 1056
+    },
+    {
+      "name": "releases:豆瓣·影评",
+      "ok": true,
+      "count": 20,
+      "ms": 825
     },
     {
       "name": "inspiration:头条热榜",
       "ok": true,
       "count": 50,
-      "ms": 1111
+      "ms": 1193
     },
     {
       "name": "inspiration:B站排行",
-      "ok": true,
-      "count": 100,
-      "ms": 1000
+      "ok": false,
+      "error": "空结果",
+      "ms": 547
     },
     {
       "name": "podcast:关注·文化有限",
       "ok": true,
       "count": 1,
-      "ms": 1701
+      "ms": 1988
     },
     {
       "name": "podcast:关注·忽左忽右",
       "ok": true,
       "count": 1,
-      "ms": 74
+      "ms": 152
     },
     {
       "name": "podcast:关注·东腔西调",
       "ok": true,
       "count": 1,
-      "ms": 1684
+      "ms": 1747
+    },
+    {
+      "name": "sanlian:三联生活周刊",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 10482
     }
   ]
 }
