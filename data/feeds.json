@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:14:59.584Z",
+  "updatedAt": "2026-12-06T21:49:04.972Z",
   "news": {
     "data": [
       {
@@ -185,7 +185,7 @@
         "summary": ""
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "ai": {
@@ -261,7 +261,7 @@
         "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。"
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "stock": {
@@ -315,7 +315,7 @@
         "up": false
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "podcastHot": {
@@ -409,29 +409,29 @@
         "summary": "思宇_XgEd · 喜剧/休闲 · Apple 播客中国区排名第 8"
       },
       {
-        "id": "ap-1592646595",
+        "id": "ap-1771401634",
         "rank": 9,
+        "title": "谭立人",
+        "podcaster": "谭立人",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/79/b1/6c/79b16c71-d7c8-47d1-8f30-0e555cc88f0e/mza_12677056158333262421.jpg/100x100bb.png",
+        "genre": "休闲",
+        "date": "Sun, 6 Dec",
+        "url": "https://podcasts.apple.com/cn/podcast/%E8%B0%AD%E7%AB%8B%E4%BA%BA/id1771401634",
+        "summary": "谭立人 · 休闲 · Apple 播客中国区排名第 9"
+      },
+      {
+        "id": "ap-1592646595",
+        "rank": 10,
         "title": "不开玩笑 Jokes Aside",
         "podcaster": "不开玩笑JokesAside",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/cd/70/21cd70cc-dcfc-92b9-a9ea-4a5157c51492/mza_7676498698769175882.jpeg/100x100bb.png",
         "genre": "喜剧 / 艺术",
         "date": "Sun, 6 Dec",
         "url": "https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%BC%80%E7%8E%A9%E7%AC%91-jokes-aside/id1592646595",
-        "summary": "不开玩笑JokesAside · 喜剧/艺术 · Apple 播客中国区排名第 9"
-      },
-      {
-        "id": "ap-1676099257",
-        "rank": 10,
-        "title": "搞钱女孩",
-        "podcaster": "搞钱女孩小辉",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/d2/5e/54d25e7d-fe19-dcf0-cb4b-85dce4ec10b0/mza_2102588857142453432.jpeg/100x100bb.png",
-        "genre": "社会与文化 / 商务",
-        "date": "Sun, 6 Dec",
-        "url": "https://podcasts.apple.com/cn/podcast/%E6%90%9E%E9%92%B1%E5%A5%B3%E5%AD%A9/id1676099257",
-        "summary": "搞钱女孩小辉 · 社会与文化/商务 · Apple 播客中国区排名第 10"
+        "summary": "不开玩笑JokesAside · 喜剧/艺术 · Apple 播客中国区排名第 10"
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "podcastFollow": {
@@ -487,34 +487,26 @@
         "url": "https://www.ximalaya.com/sound/1038207909"
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "sanlian": {
     "data": [
       {
-        "id": "sl-275387",
-        "title": "曾经，琉璃世界白雪红梅",
+        "id": "sl-255920",
+        "title": "积雪兆丰年：物候变迁、腌肉习俗里的冬藏智慧",
         "date": "2026-12-06",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=275387&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=255920&currentIdShow=y"
       },
       {
-        "id": "sl-275205",
-        "title": "“你家乡不得了啊”之山西太原",
+        "id": "sl-275250",
+        "title": "冰雪塑造的亚洲水塔",
         "date": "2026-12-06",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=275205&currentIdShow=y"
-      },
-      {
-        "id": "sl-275350",
-        "title": "什么样的水果，能打动消费者？",
-        "date": "2026-12-06",
-        "source": "三联生活周刊",
-        "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=275350&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=275250&currentIdShow=y"
       },
       {
         "id": "sl-5293",
@@ -523,14 +515,6 @@
         "source": "三联生活周刊",
         "summary": "",
         "url": "https://www.lifeweek.com.cn/news?currentId=5293&currentIdShow=y"
-      },
-      {
-        "id": "sl-5284",
-        "title": "人类向自然追问",
-        "date": "2026-12-06",
-        "source": "三联生活周刊",
-        "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=5284&currentIdShow=y"
       },
       {
         "id": "sl-4412",
@@ -557,16 +541,16 @@
         "url": "https://www.lifeweek.com.cn/news?currentId=1767&currentIdShow=y"
       },
       {
-        "id": "sl-275504",
+        "id": "sl-275917",
         "title": "在文明现场读懂中国历史",
         "date": "2026-12-06",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=275504&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=275917&currentIdShow=y"
       }
     ],
-    "updatedAt": "2026-12-06T13:21:38.467Z",
-    "stale": true
+    "updatedAt": "2026-12-06T21:49:04.972Z",
+    "stale": false
   },
   "subscriptions": {
     "data": {
@@ -747,6 +731,15 @@
         "label": "思想文化",
         "items": [
           {
+            "title": "李賀詩歌集注｜李贺的时间意识，或鬼魂的弥赛亚力量",
+            "url": "https://book.douban.com/review/17940617/",
+            "date": "2026-12-05",
+            "source": "豆瓣·书评精选",
+            "summary": "本来只是边翻边随便记记，结果写了不少。完全非专业有错误请见谅。(又：一开始是说我总觉得李贺像尼采、但写完果然还是觉得本雅明的《历史哲学论纲》最搭。详见附。）",
+            "subject": "李賀詩歌集注",
+            "rating": "力荐"
+          },
+          {
             "title": "Die Sache der Logik｜序言",
             "url": "https://book.douban.com/review/17932186/",
             "date": "2026-11-30",
@@ -792,12 +785,12 @@
             "rating": "力荐"
           },
           {
-            "title": "李賀詩歌集注｜李贺的时间意识，或鬼魂的弥赛亚力量",
-            "url": "https://book.douban.com/review/17940617/",
-            "date": "2026-12-05",
+            "title": "写作与生活｜书摘｜这一天实在太美了，以至于我把我的这一天送给了你。",
+            "url": "https://book.douban.com/review/17937533/",
+            "date": "2026-12-03",
             "source": "豆瓣·书评精选",
-            "summary": "本来只是边翻边随便记记，结果写了不少。完全非专业有错误请见谅。(又：一开始是说我总觉得李贺像尼采、但写完果然还是觉得本雅明的《历史哲学论纲》最搭。详见附。）",
-            "subject": "李賀詩歌集注",
+            "summary": "时隔三",
+            "subject": "写作与生活",
             "rating": "力荐"
           },
           {
@@ -808,15 +801,6 @@
             "summary": "",
             "subject": "美术、神话与祭祀",
             "rating": "还行"
-          },
-          {
-            "title": "写作与生活｜书摘｜这一天实在太美了，以至于我把我的这一天送给了你。",
-            "url": "https://book.douban.com/review/17937533/",
-            "date": "2026-12-03",
-            "source": "豆瓣·书评精选",
-            "summary": "时隔三",
-            "subject": "写作与生活",
-            "rating": "力荐"
           }
         ]
       },
@@ -900,7 +884,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "inspiration": {
@@ -908,50 +892,50 @@
       {
         "title": "吴宜泽成首位00后斯诺克世界第一",
         "source": "抖音热搜",
-        "heat": "1240万",
+        "heat": "1210万",
         "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E9%A6%96%E4%BD%8D00%E5%90%8E%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80"
       },
       {
-        "title": "AG卫冕2026CFS冠军",
+        "title": "大同古城落雪氛围感拉满",
         "source": "抖音热搜",
-        "heat": "1201万",
-        "url": "https://www.douyin.com/search/AG%E5%8D%AB%E5%86%952026CFS%E5%86%A0%E5%86%9B"
+        "heat": "1160万",
+        "url": "https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1"
       },
       {
         "title": "中国海上风电占全球一半以上",
         "source": "抖音热搜",
-        "heat": "1193万",
+        "heat": "1151万",
         "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E9%A3%8E%E7%94%B5%E5%8D%A0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E4%BB%A5%E4%B8%8A"
+      },
+      {
+        "title": "纽约数千人集会悼念遇袭华人厨师",
+        "source": "抖音热搜",
+        "heat": "1140万",
+        "url": "https://www.douyin.com/search/%E7%BA%BD%E7%BA%A6%E6%95%B0%E5%8D%83%E4%BA%BA%E9%9B%86%E4%BC%9A%E6%82%BC%E5%BF%B5%E9%81%87%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88"
       },
       {
         "title": "马航MH370失联12年后重启搜寻",
         "source": "抖音热搜",
-        "heat": "1166万",
+        "heat": "1083万",
         "url": "https://www.douyin.com/search/%E9%A9%AC%E8%88%AAMH370%E5%A4%B1%E8%81%9412%E5%B9%B4%E5%90%8E%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB"
       },
       {
         "title": "用破古西坡哟打开冬日穿搭",
         "source": "抖音热搜",
-        "heat": "1090万",
+        "heat": "1073万",
         "url": "https://www.douyin.com/search/%E7%94%A8%E7%A0%B4%E5%8F%A4%E8%A5%BF%E5%9D%A1%E5%93%9F%E6%89%93%E5%BC%80%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD"
-      },
-      {
-        "title": "大同古城落雪氛围感拉满",
-        "source": "抖音热搜",
-        "heat": "1049万",
-        "url": "https://www.douyin.com/search/%E5%A4%A7%E5%90%8C%E5%8F%A4%E5%9F%8E%E8%90%BD%E9%9B%AA%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1"
       },
       {
         "title": "环球影城下雪秒变霍格沃茨",
         "source": "抖音热搜",
-        "heat": "937万",
+        "heat": "959万",
         "url": "https://www.douyin.com/search/%E7%8E%AF%E7%90%83%E5%BD%B1%E5%9F%8E%E4%B8%8B%E9%9B%AA%E7%A7%92%E5%8F%98%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8"
       },
       {
-        "title": "混团世界杯国乒力克日本夺冠",
+        "title": "AG卫冕2026CFS冠军",
         "source": "抖音热搜",
-        "heat": "934万",
-        "url": "https://www.douyin.com/search/%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC%E5%A4%BA%E5%86%A0"
+        "heat": "951万",
+        "url": "https://www.douyin.com/search/AG%E5%8D%AB%E5%86%952026CFS%E5%86%A0%E5%86%9B"
       },
       {
         "title": "从张居正法之必行看总书记用典考量",
@@ -992,45 +976,56 @@
       {
         "title": "纽约市长回应华人厨师被殴身亡",
         "source": "头条热榜",
-        "heat": "3854万",
-        "url": "https://www.toutiao.com/trending/7715729393872502793/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715729393872502793%22%2C%22hot_board_impr_id%22%3A%2220261207031455514333567E47E95465B7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7715729393872502793"
-      },
-      {
-        "title": "唐国强时隔32年再演诸葛亮",
-        "source": "头条热榜",
-        "heat": "3488万",
-        "url": "https://www.toutiao.com/trending/7714807573585576457/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714807573585576457%22%2C%22hot_board_impr_id%22%3A%2220261207031455514333567E47E95465B7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE%22%7D&rank=&style_id=40132&topic_id=7714807573585576457"
-      },
-      {
-        "title": "读懂中国经济发展中的“政策耐心”",
-        "source": "头条热榜",
-        "heat": "3156万",
-        "url": "https://www.toutiao.com/article/7716072244648329791"
+        "heat": "3931万",
+        "url": "https://www.toutiao.com/trending/7715729393872502793/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715729393872502793%22%2C%22hot_board_impr_id%22%3A%22202612070548527E2794D56B226A701EE3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7715729393872502793"
       },
       {
         "title": "梅德韦杰夫再次当选统俄党主席",
         "source": "头条热榜",
-        "heat": "2855万",
-        "url": "https://www.toutiao.com/trending/7716168132125196851/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716168132125196851%22%2C%22hot_board_impr_id%22%3A%2220261207031455514333567E47E95465B7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%85%E5%BE%B7%E9%9F%A6%E6%9D%B0%E5%A4%AB%E5%86%8D%E6%AC%A1%E5%BD%93%E9%80%89%E7%BB%9F%E4%BF%84%E5%85%9A%E4%B8%BB%E5%B8%AD%22%7D&rank=&style_id=40132&topic_id=7716168132125196851"
+        "heat": "3557万",
+        "url": "https://www.toutiao.com/trending/7716168132125196851/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716168132125196851%22%2C%22hot_board_impr_id%22%3A%22202612070548527E2794D56B226A701EE3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%85%E5%BE%B7%E9%9F%A6%E6%9D%B0%E5%A4%AB%E5%86%8D%E6%AC%A1%E5%BD%93%E9%80%89%E7%BB%9F%E4%BF%84%E5%85%9A%E4%B8%BB%E5%B8%AD%22%7D&rank=&style_id=40132&topic_id=7716168132125196851"
+      },
+      {
+        "title": "读懂中国经济发展中的“政策耐心”",
+        "source": "头条热榜",
+        "heat": "3219万",
+        "url": "https://www.toutiao.com/article/7716072244648329791"
+      },
+      {
+        "title": "唐国强时隔32年再演诸葛亮",
+        "source": "头条热榜",
+        "heat": "2912万",
+        "url": "https://www.toutiao.com/trending/7714807573585576457/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714807573585576457%22%2C%22hot_board_impr_id%22%3A%22202612070548527E2794D56B226A701EE3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE%22%7D&rank=&style_id=40132&topic_id=7714807573585576457"
       },
       {
         "title": "国乒混团世界杯四连冠",
         "source": "头条热榜",
-        "heat": "2584万",
-        "url": "https://www.toutiao.com/trending/7716185953143885354/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716185953143885354%22%2C%22hot_board_impr_id%22%3A%2220261207031455514333567E47E95465B7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E8%BF%9E%E5%86%A0%22%7D&rank=&style_id=40132&topic_id=7716185953143885354"
+        "heat": "2635万",
+        "url": "https://www.toutiao.com/trending/7716185953143885354/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716185953143885354%22%2C%22hot_board_impr_id%22%3A%22202612070548527E2794D56B226A701EE3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E8%BF%9E%E5%86%A0%22%7D&rank=&style_id=40132&topic_id=7716185953143885354"
       },
       {
-        "title": "牛弹琴：42岁华人厨师的命震醒无数人",
+        "title": "橘子还是桔子 到底哪个才规范",
         "source": "头条热榜",
-        "heat": "2338万",
-        "url": "https://www.toutiao.com/trending/7716146762863349289/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716146762863349289%22%2C%22hot_board_impr_id%22%3A%2220261207031455514333567E47E95465B7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%9B%E5%BC%B9%E7%90%B4%EF%BC%9A42%E5%B2%81%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%9A%84%E5%91%BD%E9%9C%87%E9%86%92%E6%97%A0%E6%95%B0%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7716146762863349289"
+        "heat": "2384万",
+        "url": "https://www.toutiao.com/trending/7715989074985796146/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%223%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715989074985796146%22%2C%22hot_board_impr_id%22%3A%22202612070548527E2794D56B226A701EE3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A9%98%E5%AD%90%E8%BF%98%E6%98%AF%E6%A1%94%E5%AD%90+%E5%88%B0%E5%BA%95%E5%93%AA%E4%B8%AA%E6%89%8D%E8%A7%84%E8%8C%83%22%7D&rank=&style_id=40132&topic_id=7715989074985796146"
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "releases": {
     "data": [
+      {
+        "title": "李賀詩歌集注｜李贺的时间意识，或鬼魂的弥赛亚力量",
+        "url": "https://book.douban.com/review/17940617/",
+        "date": "2026-12-05",
+        "source": "豆瓣·书评",
+        "summary": "本来只是边翻边随便记记，结果写了不少。完全非专业有错误请见谅。(又：一开始是说我总觉得李贺像尼采、但写完果然还是觉得本雅明的《历史哲学论纲》最搭。详见附。）",
+        "subject": "李賀詩歌集注",
+        "rating": "力荐",
+        "type": "book",
+        "desc": "本来只是边翻边随便记记，结果写了不少。完全非专业有错误请见谅。(又：一开始是说我总觉得李贺像尼采、但写完果然还是觉得本雅明的《历史哲学论纲》最搭。详见附。）"
+      },
       {
         "title": "Die Sache der Logik｜序言",
         "url": "https://book.douban.com/review/17932186/",
@@ -1087,15 +1082,15 @@
         "desc": "2026年对我而言最重要的阅读之一。读到结语部分，作者说在恋爱关系刚开始时，很多人就已经在想象与对方共度余生的场景，却不会在认识新朋友时“学会如何展望与对方共有的未来”——过去两天里我一直在回味这句话。与其说我希望找到什么人去实践基于友谊的共居生活，不如说我只是不愿否定自己最本"
       },
       {
-        "title": "李賀詩歌集注｜李贺的时间意识，或鬼魂的弥赛亚力量",
-        "url": "https://book.douban.com/review/17940617/",
-        "date": "2026-12-05",
+        "title": "写作与生活｜书摘｜这一天实在太美了，以至于我把我的这一天送给了你。",
+        "url": "https://book.douban.com/review/17937533/",
+        "date": "2026-12-03",
         "source": "豆瓣·书评",
-        "summary": "本来只是边翻边随便记记，结果写了不少。完全非专业有错误请见谅。(又：一开始是说我总觉得李贺像尼采、但写完果然还是觉得本雅明的《历史哲学论纲》最搭。详见附。）",
-        "subject": "李賀詩歌集注",
+        "summary": "时隔三",
+        "subject": "写作与生活",
         "rating": "力荐",
         "type": "book",
-        "desc": "本来只是边翻边随便记记，结果写了不少。完全非专业有错误请见谅。(又：一开始是说我总觉得李贺像尼采、但写完果然还是觉得本雅明的《历史哲学论纲》最搭。详见附。）"
+        "desc": "时隔三"
       },
       {
         "title": "美术、神话与祭祀｜重审张光直“萨满主义论”",
@@ -1107,17 +1102,6 @@
         "rating": "还行",
         "type": "book",
         "desc": ""
-      },
-      {
-        "title": "写作与生活｜书摘｜这一天实在太美了，以至于我把我的这一天送给了你。",
-        "url": "https://book.douban.com/review/17937533/",
-        "date": "2026-12-03",
-        "source": "豆瓣·书评",
-        "summary": "时隔三",
-        "subject": "写作与生活",
-        "rating": "力荐",
-        "type": "book",
-        "desc": "时隔三"
       },
       {
         "title": "此刻的生活｜霸凌不容美化！现实题材创作须坚守价值底线",
@@ -1186,7 +1170,7 @@
         "desc": "二战"
       }
     ],
-    "updatedAt": "2026-12-06T19:14:59.584Z",
+    "updatedAt": "2026-12-06T21:49:04.972Z",
     "stale": false
   },
   "photography": {
@@ -1199,217 +1183,217 @@
       "name": "news:中新网·要闻",
       "ok": true,
       "count": 30,
-      "ms": 902
+      "ms": 1233
     },
     {
       "name": "sub:美学感知·落日间",
       "ok": true,
       "count": 1,
-      "ms": 1015
+      "ms": 1422
     },
     {
       "name": "ai:量子位",
       "ok": true,
       "count": 10,
-      "ms": 1043
+      "ms": 1501
     },
     {
       "name": "sub:美学感知·先生制造",
       "ok": true,
       "count": 20,
-      "ms": 122
+      "ms": 128
     },
     {
       "name": "sub:美学感知·海边的西赛罗",
       "ok": true,
       "count": 20,
-      "ms": 103
+      "ms": 153
     },
     {
       "name": "sub:美学感知·莫言读书会",
       "ok": true,
       "count": 20,
-      "ms": 85
+      "ms": 117
     },
     {
       "name": "stock:腾讯行情",
       "ok": true,
       "count": 6,
-      "ms": 1415
-    },
-    {
-      "name": "photography:r/portraits",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2234
+      "ms": 1839
     },
     {
       "name": "photography:r/landscapephotography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2240
+      "ms": 2149
     },
     {
-      "name": "photography:r/foodphotography",
+      "name": "photography:r/portraits",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2238
-    },
-    {
-      "name": "photography:r/streetphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 2242
+      "ms": 2153
     },
     {
       "name": "photography:r/photography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2251
+      "ms": 2175
     },
     {
-      "name": "news:中新网·国内",
-      "ok": true,
-      "count": 30,
-      "ms": 1430
+      "name": "photography:r/streetphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2178
     },
     {
       "name": "photography:r/FilmPhotography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 2262
+      "ms": 2192
     },
     {
-      "name": "news:中新网·社会",
+      "name": "photography:r/foodphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 2192
+    },
+    {
+      "name": "news:中新网·国内",
       "ok": true,
       "count": 30,
-      "ms": 214
-    },
-    {
-      "name": "news:中新网·国际",
-      "ok": true,
-      "count": 30,
-      "ms": 17
-    },
-    {
-      "name": "podcast:Apple中国热榜",
-      "ok": true,
-      "count": 10,
-      "ms": 2560
+      "ms": 1017
     },
     {
       "name": "inspiration:抖音热搜",
       "ok": true,
       "count": 50,
-      "ms": 2574
+      "ms": 2311
+    },
+    {
+      "name": "news:中新网·社会",
+      "ok": true,
+      "count": 30,
+      "ms": 254
+    },
+    {
+      "name": "news:中新网·国际",
+      "ok": true,
+      "count": 30,
+      "ms": 16
+    },
+    {
+      "name": "podcast:Apple中国热榜",
+      "ok": true,
+      "count": 10,
+      "ms": 2514
     },
     {
       "name": "news:知乎日报",
       "ok": false,
       "error": "fetch failed",
-      "ms": 280
+      "ms": 158
     },
     {
       "name": "ai:36氪",
       "ok": false,
       "error": "空结果",
-      "ms": 2274
+      "ms": 1561
     },
     {
-      "name": "podcast:关注·来都来了",
+      "name": "sanlian:三联生活周刊",
       "ok": true,
-      "count": 1,
-      "ms": 3599
+      "count": 7,
+      "ms": 3306
     },
     {
       "name": "releases:豆瓣·书评",
       "ok": true,
       "count": 20,
-      "ms": 3613
+      "ms": 3458
     },
     {
-      "name": "sub:思想文化·豆瓣·书评精选",
-      "ok": true,
-      "count": 20,
-      "ms": 2607
-    },
-    {
-      "name": "releases:豆瓣·影评",
-      "ok": true,
-      "count": 20,
-      "ms": 924
-    },
-    {
-      "name": "sub:心理成长·知乎日报",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 674
-    },
-    {
-      "name": "sub:生活方式·中新网·生活",
-      "ok": true,
-      "count": 19,
-      "ms": 215
-    },
-    {
-      "name": "sub:生活方式·中新网·财经",
-      "ok": true,
-      "count": 30,
-      "ms": 18
-    },
-    {
-      "name": "podcast:关注·不合时宜",
+      "name": "podcast:关注·来都来了",
       "ok": true,
       "count": 1,
-      "ms": 1663
-    },
-    {
-      "name": "inspiration:百度热搜",
-      "ok": true,
-      "count": 51,
-      "ms": 2788
+      "ms": 3802
     },
     {
       "name": "news:百度热搜",
       "ok": true,
       "count": 51,
-      "ms": 2594
+      "ms": 1211
+    },
+    {
+      "name": "inspiration:百度热搜",
+      "ok": true,
+      "count": 51,
+      "ms": 1554
+    },
+    {
+      "name": "sub:思想文化·豆瓣·书评精选",
+      "ok": true,
+      "count": 20,
+      "ms": 2223
+    },
+    {
+      "name": "sub:心理成长·知乎日报",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 63
+    },
+    {
+      "name": "releases:豆瓣·影评",
+      "ok": true,
+      "count": 20,
+      "ms": 779
+    },
+    {
+      "name": "sub:生活方式·中新网·生活",
+      "ok": true,
+      "count": 19,
+      "ms": 254
+    },
+    {
+      "name": "sub:生活方式·中新网·财经",
+      "ok": true,
+      "count": 30,
+      "ms": 15
+    },
+    {
+      "name": "podcast:关注·不合时宜",
+      "ok": true,
+      "count": 1,
+      "ms": 613
     },
     {
       "name": "inspiration:头条热榜",
       "ok": true,
       "count": 50,
-      "ms": 788
+      "ms": 1151
     },
     {
       "name": "podcast:关注·文化有限",
       "ok": true,
       "count": 1,
-      "ms": 1407
+      "ms": 1502
     },
     {
       "name": "podcast:关注·忽左忽右",
       "ok": true,
       "count": 1,
-      "ms": 125
+      "ms": 78
     },
     {
       "name": "inspiration:B站排行",
       "ok": true,
       "count": 100,
-      "ms": 791
+      "ms": 1162
     },
     {
       "name": "podcast:关注·东腔西调",
       "ok": true,
       "count": 1,
-      "ms": 1698
-    },
-    {
-      "name": "sanlian:三联生活周刊",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 10492
+      "ms": 11382
     }
   ]
 }
