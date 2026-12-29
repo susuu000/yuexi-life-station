@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:46:31.858Z",
+  "updatedAt": "2026-12-29T21:10:18.031Z",
   "news": {
     "data": [
       {
@@ -164,21 +164,21 @@
         "summary": ""
       },
       {
-        "title": "普京同古巴国家主席通话",
-        "url": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%E5%90%8C%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E9%80%9A%E8%AF%9D&sa=fyb_news",
-        "date": "2026-12-29",
-        "source": "百度热搜",
-        "summary": ""
-      },
-      {
         "title": "女子羽绒服穿了2年才知是鸡毛",
         "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%A9%BF%E4%BA%862%E5%B9%B4%E6%89%8D%E7%9F%A5%E6%98%AF%E9%B8%A1%E6%AF%9B&sa=fyb_news",
         "date": "2026-12-29",
         "source": "百度热搜",
         "summary": ""
+      },
+      {
+        "title": "普京同古巴国家主席通话",
+        "url": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%E5%90%8C%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E9%80%9A%E8%AF%9D&sa=fyb_news",
+        "date": "2026-12-29",
+        "source": "百度热搜",
+        "summary": ""
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "ai": {
@@ -254,7 +254,7 @@
         "summary": "成本节省率最高达66.5%"
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "stock": {
@@ -308,7 +308,7 @@
         "up": true
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "podcastHot": {
@@ -347,26 +347,26 @@
         "summary": "霓达播台NidaMedia · 犯罪纪实/休闲 · Apple 播客中国区排名第 3"
       },
       {
-        "id": "ap-1731784296",
-        "rank": 4,
-        "title": "天真不天真",
-        "podcaster": "杨天真本真",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/bf/ca/c8bfca7f-a52c-67e1-6d93-fb31fb559324/mza_5986718045801936242.jpg/100x100bb.png",
-        "genre": "休闲",
-        "date": "Tue, 29 De",
-        "url": "https://podcasts.apple.com/cn/podcast/%E5%A4%A9%E7%9C%9F%E4%B8%8D%E5%A4%A9%E7%9C%9F/id1731784296",
-        "summary": "杨天真本真 · 休闲 · Apple 播客中国区排名第 4"
-      },
-      {
         "id": "ap-1582119137",
-        "rank": 5,
+        "rank": 4,
         "title": "岩中花述",
         "podcaster": "GIADA",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/61/68/6661682f-e63e-e4ae-9a2b-24e0f469e691/mza_10195277240598994553.jpg/100x100bb.png",
         "genre": "艺术",
         "date": "Tue, 29 De",
         "url": "https://podcasts.apple.com/cn/podcast/%E5%B2%A9%E4%B8%AD%E8%8A%B1%E8%BF%B0/id1582119137",
-        "summary": "GIADA · 艺术 · Apple 播客中国区排名第 5"
+        "summary": "GIADA · 艺术 · Apple 播客中国区排名第 4"
+      },
+      {
+        "id": "ap-1731784296",
+        "rank": 5,
+        "title": "天真不天真",
+        "podcaster": "杨天真本真",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/bf/ca/c8bfca7f-a52c-67e1-6d93-fb31fb559324/mza_5986718045801936242.jpg/100x100bb.png",
+        "genre": "休闲",
+        "date": "Tue, 29 De",
+        "url": "https://podcasts.apple.com/cn/podcast/%E5%A4%A9%E7%9C%9F%E4%B8%8D%E5%A4%A9%E7%9C%9F/id1731784296",
+        "summary": "杨天真本真 · 休闲 · Apple 播客中国区排名第 5"
       },
       {
         "id": "ap-1603580035",
@@ -424,7 +424,7 @@
         "summary": "思宇_XgEd · 喜剧/休闲 · Apple 播客中国区排名第 10"
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "podcastFollow": {
@@ -480,26 +480,26 @@
         "url": "https://www.ximalaya.com/sound/1043569900"
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "sanlian": {
     "data": [
       {
-        "id": "sl-276987",
-        "title": "学经济学，能让我们更会做决定吗？",
+        "id": "sl-277049",
+        "title": "施展×窦文涛：我们都是远道而来的人",
         "date": "2026-12-29",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=276987&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=277049&currentIdShow=y"
       },
       {
-        "id": "sl-277071",
-        "title": "对话薛兆丰：可以错过，但不要做错！用经济学把自己重新养一遍",
+        "id": "sl-263792",
+        "title": "从城市回到小镇：几个年轻人的故事",
         "date": "2026-12-29",
         "source": "三联生活周刊",
         "summary": "",
-        "url": "https://www.lifeweek.com.cn/news?currentId=277071&currentIdShow=y"
+        "url": "https://www.lifeweek.com.cn/news?currentId=263792&currentIdShow=y"
       },
       {
         "id": "sl-5309",
@@ -558,8 +558,8 @@
         "url": "https://www.lifeweek.com.cn/news?currentId=1767&currentIdShow=y"
       }
     ],
-    "updatedAt": "2026-12-29T12:24:59.139Z",
-    "stale": true
+    "updatedAt": "2026-12-29T21:10:18.031Z",
+    "stale": false
   },
   "subscriptions": {
     "data": {
@@ -776,6 +776,15 @@
             "rating": "力荐"
           },
           {
+            "title": "Du même à l'autre｜德里达：险象环生的胡塞尔《第五沉思》（译）",
+            "url": "https://book.douban.com/review/17976970/",
+            "date": "2026-12-29",
+            "source": "豆瓣·书评精选",
+            "summary": "出处：Jacques Derrida, Du même à l’autre : Deux cours sur Husserl, 1963, éd. Raphaël Authier et Édou",
+            "subject": "Du même à l'autre",
+            "rating": "力荐"
+          },
+          {
             "title": "论无能｜为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异",
             "url": "https://book.douban.com/review/17964180/",
             "date": "2026-12-20",
@@ -800,15 +809,6 @@
             "source": "豆瓣·书评精选",
             "summary": "佛教的否定逻辑在历史哲学上的表现，是基于正、像、末的时代区分的末法观；作为在精神的次元上承受并表现从平安末期到镰仓时代的巨大时代转换的范畴，“末法之世”“末世”的说法，在广泛阶层的人们的感觉中扎下根来。对世间",
             "subject": "丸山眞男講義録〈第4冊〉日本政治思想史 1964",
-            "rating": "力荐"
-          },
-          {
-            "title": "History of Political Philosophy｜【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版）",
-            "url": "https://book.douban.com/review/17962522/",
-            "date": "2026-12-19",
-            "source": "豆瓣·书评精选",
-            "summary": "速报：施特劳斯与克罗波西编著的《政治哲学史》（第三版）已经由Gemini Hydrogen翻译完成，封面制作利用Codex 6.3 Astra。做有一版正统封面，一版变体",
-            "subject": "History of Political Philosophy",
             "rating": "力荐"
           }
         ]
@@ -893,7 +893,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "inspiration": {
@@ -901,38 +901,38 @@
       {
         "title": "普京确认俄导弹误入芬兰",
         "source": "抖音热搜",
-        "heat": "1210万",
+        "heat": "1159万",
         "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%AF%AF%E5%85%A5%E8%8A%AC%E5%85%B0"
       },
       {
         "title": "副部级“老虎”倪强被判死缓",
         "source": "抖音热搜",
-        "heat": "1153万",
+        "heat": "1156万",
         "url": "https://www.douyin.com/search/%E5%89%AF%E9%83%A8%E7%BA%A7%E2%80%9C%E8%80%81%E8%99%8E%E2%80%9D%E5%80%AA%E5%BC%BA%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93"
       },
       {
         "title": "节前消费市场热起来了",
         "source": "抖音热搜",
-        "heat": "1143万",
+        "heat": "1140万",
         "url": "https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86"
       },
       {
         "title": "小蛋糕才是糕手跨年硬通货",
         "source": "抖音热搜",
-        "heat": "1136万",
+        "heat": "1139万",
         "url": "https://www.douyin.com/search/%E5%B0%8F%E8%9B%8B%E7%B3%95%E6%89%8D%E6%98%AF%E7%B3%95%E6%89%8B%E8%B7%A8%E5%B9%B4%E7%A1%AC%E9%80%9A%E8%B4%A7"
-      },
-      {
-        "title": "年末将至请健康请幸福请顺利",
-        "source": "抖音热搜",
-        "heat": "1072万",
-        "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9"
       },
       {
         "title": "2026不扫兴2027更尽兴",
         "source": "抖音热搜",
-        "heat": "1055万",
+        "heat": "1073万",
         "url": "https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4"
+      },
+      {
+        "title": "年末将至请健康请幸福请顺利",
+        "source": "抖音热搜",
+        "heat": "1055万",
+        "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9"
       },
       {
         "title": "AI诗人演唱会你听过吗",
@@ -971,55 +971,55 @@
         "url": "https://m.baidu.com/s?word=%E6%BF%80%E5%8F%91%E2%80%9C%E8%BF%9B%E2%80%9D%E7%9A%84%E5%8A%A8%E8%83%BD&sa=fyb_news"
       },
       {
-        "title": "普京同古巴国家主席通话",
-        "source": "百度热搜",
-        "heat": "",
-        "url": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%E5%90%8C%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E9%80%9A%E8%AF%9D&sa=fyb_news"
-      },
-      {
         "title": "女子羽绒服穿了2年才知是鸡毛",
         "source": "百度热搜",
         "heat": "",
         "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%A9%BF%E4%BA%862%E5%B9%B4%E6%89%8D%E7%9F%A5%E6%98%AF%E9%B8%A1%E6%AF%9B&sa=fyb_news"
       },
       {
+        "title": "普京同古巴国家主席通话",
+        "source": "百度热搜",
+        "heat": "",
+        "url": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%E5%90%8C%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E9%80%9A%E8%AF%9D&sa=fyb_news"
+      },
+      {
         "title": "2027年国补为啥没有了手机家电",
         "source": "头条热榜",
-        "heat": "4090万",
-        "url": "https://www.toutiao.com/trending/7724317641875324969/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724317641875324969%22%2C%22hot_board_impr_id%22%3A%2220261230024625A4B7F3DE39F10F454A12%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%9B%BD%E8%A1%A5%E4%B8%BA%E5%95%A5%E6%B2%A1%E6%9C%89%E4%BA%86%E6%89%8B%E6%9C%BA%E5%AE%B6%E7%94%B5%22%7D&rank=&style_id=40132&topic_id=7724317641875324969"
+        "heat": "4207万",
+        "url": "https://www.toutiao.com/trending/7724317641875324969/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724317641875324969%22%2C%22hot_board_impr_id%22%3A%2220261230051013E33CB21BBFEC4E37F91D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%9B%BD%E8%A1%A5%E4%B8%BA%E5%95%A5%E6%B2%A1%E6%9C%89%E4%BA%86%E6%89%8B%E6%9C%BA%E5%AE%B6%E7%94%B5%22%7D&rank=&style_id=40132&topic_id=7724317641875324969"
       },
       {
         "title": "读懂中国外贸的两个超级角色",
         "source": "头条热榜",
-        "heat": "3349万",
-        "url": "https://www.toutiao.com/trending/7724484427295916073/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484427295916073%22%2C%22hot_board_impr_id%22%3A%2220261230024625A4B7F3DE39F10F454A12%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%9A%84%E4%B8%A4%E4%B8%AA%E8%B6%85%E7%BA%A7%E8%A7%92%E8%89%B2%22%7D&rank=&style_id=40132&topic_id=7724484427295916073"
+        "heat": "3445万",
+        "url": "https://www.toutiao.com/trending/7724484427295916073/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484427295916073%22%2C%22hot_board_impr_id%22%3A%2220261230051013E33CB21BBFEC4E37F91D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%9A%84%E4%B8%A4%E4%B8%AA%E8%B6%85%E7%BA%A7%E8%A7%92%E8%89%B2%22%7D&rank=&style_id=40132&topic_id=7724484427295916073"
       },
       {
-        "title": "古巴现存军事力量规模曝光",
+        "title": "58岁女子每天练力量身材如少女",
         "source": "头条热榜",
-        "heat": "3030万",
-        "url": "https://www.toutiao.com/trending/7724155712142114859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724155712142114859%22%2C%22hot_board_impr_id%22%3A%2220261230024625A4B7F3DE39F10F454A12%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E7%8E%B0%E5%AD%98%E5%86%9B%E4%BA%8B%E5%8A%9B%E9%87%8F%E8%A7%84%E6%A8%A1%E6%9B%9D%E5%85%89%22%7D&rank=&style_id=40132&topic_id=7724155712142114859"
+        "heat": "3117万",
+        "url": "https://www.toutiao.com/trending/7724208578702164507/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724208578702164507%22%2C%22hot_board_impr_id%22%3A%2220261230051013E33CB21BBFEC4E37F91D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2258%E5%B2%81%E5%A5%B3%E5%AD%90%E6%AF%8F%E5%A4%A9%E7%BB%83%E5%8A%9B%E9%87%8F%E8%BA%AB%E6%9D%90%E5%A6%82%E5%B0%91%E5%A5%B3%22%7D&rank=&style_id=40132&topic_id=7724208578702164507"
       },
       {
         "title": "劳尔·卡斯特罗：宁愿死也不愿被活捉",
         "source": "头条热榜",
-        "heat": "2742万",
-        "url": "https://www.toutiao.com/trending/7723949502293377043/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723949502293377043%22%2C%22hot_board_impr_id%22%3A%2220261230024625A4B7F3DE39F10F454A12%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8A%B3%E5%B0%94%C2%B7%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97%EF%BC%9A%E5%AE%81%E6%84%BF%E6%AD%BB%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A2%AB%E6%B4%BB%E6%8D%89%22%7D&rank=&style_id=40132&topic_id=7723949502293377043"
+        "heat": "2820万",
+        "url": "https://www.toutiao.com/trending/7723949502293377043/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723949502293377043%22%2C%22hot_board_impr_id%22%3A%2220261230051013E33CB21BBFEC4E37F91D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8A%B3%E5%B0%94%C2%B7%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97%EF%BC%9A%E5%AE%81%E6%84%BF%E6%AD%BB%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A2%AB%E6%B4%BB%E6%8D%89%22%7D&rank=&style_id=40132&topic_id=7723949502293377043"
       },
       {
-        "title": "2027年元旦将冷冷冷冷开场",
+        "title": "人民日报评李乃文批一些演员不如AI",
         "source": "头条热榜",
-        "heat": "2481万",
-        "url": "https://www.toutiao.com/trending/7724544711037501483/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724544711037501483%22%2C%22hot_board_impr_id%22%3A%2220261230024625A4B7F3DE39F10F454A12%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%85%83%E6%97%A6%E5%B0%86%E5%86%B7%E5%86%B7%E5%86%B7%E5%86%B7%E5%BC%80%E5%9C%BA%22%7D&rank=&style_id=40132&topic_id=7724544711037501483"
+        "heat": "2552万",
+        "url": "https://www.toutiao.com/trending/7723626194390368319/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723626194390368319%22%2C%22hot_board_impr_id%22%3A%2220261230051013E33CB21BBFEC4E37F91D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI%22%7D&rank=&style_id=40132&topic_id=7723626194390368319"
       },
       {
         "title": "复联5这么拍！影院炸了我都夸它响！",
         "source": "B站热门",
-        "heat": "498万播放",
+        "heat": "501万播放",
         "url": "https://www.bilibili.com/video/BV1qo2LzGE4X"
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "releases": {
@@ -1069,6 +1069,17 @@
         "desc": "六年前的那个冬天，我们正式开始了远郊生活。我、丈夫、六岁的大女儿，以及两岁的小女儿。丈夫不顾我的劝阻买下来的房子是一座巨型“孤岛”上的阴暗巢穴。在山野荒地里开辟出来的这座巨型“孤岛”，汇聚了密集、高耸的住宅楼，一所又一所的高职类学校，似乎永远不会完"
       },
       {
+        "title": "Du même à l'autre｜德里达：险象环生的胡塞尔《第五沉思》（译）",
+        "url": "https://book.douban.com/review/17976970/",
+        "date": "2026-12-29",
+        "source": "豆瓣·书评",
+        "summary": "出处：Jacques Derrida, Du même à l’autre : Deux cours sur Husserl, 1963, éd. Raphaël Authier et Édou",
+        "subject": "Du même à l'autre",
+        "rating": "力荐",
+        "type": "book",
+        "desc": "出处：Jacques Derrida, Du même à l’autre : Deux cours sur Husserl, 1963, éd. Raphaël Authier et Édou"
+      },
+      {
         "title": "论无能｜为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异",
         "url": "https://book.douban.com/review/17964180/",
         "date": "2026-12-20",
@@ -1100,17 +1111,6 @@
         "rating": "力荐",
         "type": "book",
         "desc": "佛教的否定逻辑在历史哲学上的表现，是基于正、像、末的时代区分的末法观；作为在精神的次元上承受并表现从平安末期到镰仓时代的巨大时代转换的范畴，“末法之世”“末世”的说法，在广泛阶层的人们的感觉中扎下根来。对世间"
-      },
-      {
-        "title": "History of Political Philosophy｜【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版）",
-        "url": "https://book.douban.com/review/17962522/",
-        "date": "2026-12-19",
-        "source": "豆瓣·书评",
-        "summary": "速报：施特劳斯与克罗波西编著的《政治哲学史》（第三版）已经由Gemini Hydrogen翻译完成，封面制作利用Codex 6.3 Astra。做有一版正统封面，一版变体",
-        "subject": "History of Political Philosophy",
-        "rating": "力荐",
-        "type": "book",
-        "desc": "速报：施特劳斯与克罗波西编著的《政治哲学史》（第三版）已经由Gemini Hydrogen翻译完成，封面制作利用Codex 6.3 Astra。做有一版正统封面，一版变体"
       },
       {
         "title": "美顺与长生｜你们女的别太挑，拿了大结果还不满足？",
@@ -1179,7 +1179,7 @@
         "desc": ""
       }
     ],
-    "updatedAt": "2026-12-29T18:46:31.858Z",
+    "updatedAt": "2026-12-29T21:10:18.031Z",
     "stale": false
   },
   "photography": {
@@ -1192,217 +1192,217 @@
       "name": "news:中新网·要闻",
       "ok": true,
       "count": 30,
-      "ms": 203
+      "ms": 816
     },
     {
       "name": "sub:美学感知·落日间",
       "ok": true,
       "count": 1,
-      "ms": 745
+      "ms": 1598
     },
     {
       "name": "sub:美学感知·先生制造",
       "ok": true,
       "count": 20,
-      "ms": 108
-    },
-    {
-      "name": "stock:腾讯行情",
-      "ok": true,
-      "count": 6,
-      "ms": 999
-    },
-    {
-      "name": "sub:美学感知·海边的西赛罗",
-      "ok": true,
-      "count": 20,
-      "ms": 164
-    },
-    {
-      "name": "sub:美学感知·莫言读书会",
-      "ok": true,
-      "count": 20,
-      "ms": 108
-    },
-    {
-      "name": "ai:量子位",
-      "ok": true,
-      "count": 10,
-      "ms": 1323
-    },
-    {
-      "name": "photography:r/streetphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1348
+      "ms": 246
     },
     {
       "name": "photography:r/landscapephotography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 1348
-    },
-    {
-      "name": "photography:r/foodphotography",
-      "ok": false,
-      "error": "HTTP 403",
-      "ms": 1347
+      "ms": 1864
     },
     {
       "name": "photography:r/portraits",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 1350
+      "ms": 1871
     },
     {
-      "name": "photography:r/FilmPhotography",
+      "name": "photography:r/streetphotography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 1349
+      "ms": 1877
     },
     {
       "name": "photography:r/photography",
       "ok": false,
       "error": "HTTP 403",
-      "ms": 1380
+      "ms": 1884
     },
     {
       "name": "news:中新网·国内",
       "ok": true,
       "count": 30,
-      "ms": 1297
+      "ms": 1147
+    },
+    {
+      "name": "photography:r/foodphotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1897
     },
     {
       "name": "news:中新网·社会",
       "ok": true,
       "count": 30,
-      "ms": 27
-    },
-    {
-      "name": "podcast:Apple中国热榜",
-      "ok": true,
-      "count": 10,
-      "ms": 1504
+      "ms": 5
     },
     {
       "name": "news:中新网·国际",
       "ok": true,
       "count": 30,
-      "ms": 48
+      "ms": 4
+    },
+    {
+      "name": "photography:r/FilmPhotography",
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 1937
+    },
+    {
+      "name": "stock:腾讯行情",
+      "ok": true,
+      "count": 6,
+      "ms": 2004
+    },
+    {
+      "name": "sub:美学感知·海边的西赛罗",
+      "ok": true,
+      "count": 20,
+      "ms": 216
+    },
+    {
+      "name": "sub:美学感知·莫言读书会",
+      "ok": true,
+      "count": 20,
+      "ms": 129
+    },
+    {
+      "name": "podcast:Apple中国热榜",
+      "ok": true,
+      "count": 10,
+      "ms": 2297
     },
     {
       "name": "news:知乎日报",
       "ok": false,
       "error": "fetch failed",
-      "ms": 116
+      "ms": 416
+    },
+    {
+      "name": "ai:量子位",
+      "ok": true,
+      "count": 10,
+      "ms": 2498
     },
     {
       "name": "inspiration:抖音热搜",
       "ok": true,
       "count": 50,
-      "ms": 1783
+      "ms": 2493
+    },
+    {
+      "name": "sanlian:三联生活周刊",
+      "ok": true,
+      "count": 9,
+      "ms": 3143
     },
     {
       "name": "ai:36氪",
       "ok": false,
       "error": "空结果",
-      "ms": 903
-    },
-    {
-      "name": "releases:豆瓣·书评",
-      "ok": true,
-      "count": 20,
-      "ms": 2438
-    },
-    {
-      "name": "sub:思想文化·豆瓣·书评精选",
-      "ok": true,
-      "count": 20,
-      "ms": 1366
-    },
-    {
-      "name": "sub:心理成长·知乎日报",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 2
-    },
-    {
-      "name": "sub:生活方式·中新网·生活",
-      "ok": true,
-      "count": 10,
-      "ms": 24
+      "ms": 894
     },
     {
       "name": "podcast:关注·来都来了",
       "ok": true,
       "count": 1,
-      "ms": 2556
+      "ms": 3439
     },
     {
-      "name": "sub:生活方式·中新网·财经",
+      "name": "releases:豆瓣·书评",
       "ok": true,
-      "count": 30,
-      "ms": 49
+      "count": 20,
+      "ms": 3569
     },
     {
-      "name": "inspiration:百度热搜",
+      "name": "sub:思想文化·豆瓣·书评精选",
       "ok": true,
-      "count": 51,
-      "ms": 1000
+      "count": 20,
+      "ms": 1754
+    },
+    {
+      "name": "sub:心理成长·知乎日报",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 20
     },
     {
       "name": "news:百度热搜",
       "ok": true,
       "count": 51,
-      "ms": 1151
+      "ms": 1744
+    },
+    {
+      "name": "inspiration:百度热搜",
+      "ok": true,
+      "count": 51,
+      "ms": 1588
+    },
+    {
+      "name": "sub:生活方式·中新网·生活",
+      "ok": true,
+      "count": 10,
+      "ms": 262
     },
     {
       "name": "releases:豆瓣·影评",
       "ok": true,
       "count": 20,
-      "ms": 665
+      "ms": 750
     },
     {
-      "name": "podcast:关注·不合时宜",
+      "name": "sub:生活方式·中新网·财经",
       "ok": true,
-      "count": 1,
-      "ms": 1610
+      "count": 30,
+      "ms": 247
     },
     {
       "name": "inspiration:头条热榜",
       "ok": true,
       "count": 50,
-      "ms": 2007
+      "ms": 801
+    },
+    {
+      "name": "podcast:关注·不合时宜",
+      "ok": true,
+      "count": 1,
+      "ms": 1467
     },
     {
       "name": "inspiration:B站排行",
       "ok": true,
       "count": 100,
-      "ms": 1079
+      "ms": 649
     },
     {
       "name": "podcast:关注·文化有限",
       "ok": true,
       "count": 1,
-      "ms": 2105
+      "ms": 2071
     },
     {
       "name": "podcast:关注·忽左忽右",
       "ok": true,
       "count": 1,
-      "ms": 343
+      "ms": 124
     },
     {
       "name": "podcast:关注·东腔西调",
       "ok": true,
       "count": 1,
-      "ms": 1726
-    },
-    {
-      "name": "sanlian:三联生活周刊",
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 10487
+      "ms": 1754
     }
   ]
 }
